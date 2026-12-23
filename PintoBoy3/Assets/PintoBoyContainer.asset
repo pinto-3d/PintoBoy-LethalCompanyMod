@@ -12,4 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: -1097792660, guid: f8cef4b32541caa4ca4d73ce8c136195, type: 3}
   m_Name: PintoBoyContainer
   m_EditorClassIdentifier: 
-  assetBundles: []
+  assetBundles:
+  - assetBundleName: <None>
+    enabledByDefault: 0
+    configName: PintoBoy

@@ -12,12 +12,16 @@ MonoBehaviour:
   m_Script: {fileID: -303672662, guid: f8cef4b32541caa4ca4d73ce8c136195, type: 3}
   m_Name: Mod Information
   m_EditorClassIdentifier: 
-  <AuthorName>k__BackingField: 
-  <ModName>k__BackingField: 
-  <Version>k__BackingField: 
-  <READMEFile>k__BackingField: {fileID: 0}
-  <ChangelogFile>k__BackingField: {fileID: 0}
-  <ModDescription>k__BackingField: 
+  <AuthorName>k__BackingField: Pinto.3d
+  <ModName>k__BackingField: PintoBoy
+  <Version>k__BackingField: 3.0
+  <READMEFile>k__BackingField: {fileID: 4900000, guid: 905d6074a8ebb2a49ad5081237a9ff2c,
+    type: 3}
+  <ChangelogFile>k__BackingField: {fileID: 4900000, guid: a40b980cd1a7363478a57c4538a4359f,
+    type: 3}
+  <ModDescription>k__BackingField: Adds a scrap with minigames reminiscent of 80s
+    handhelds
   <ExtraDependencies>k__BackingField: []
   <WebsiteUrl>k__BackingField: 
-  <ModIcon>k__BackingField: {fileID: 0}
+  <ModIcon>k__BackingField: {fileID: 21300000, guid: 22ac60befb7ad2f4fb3fb96c2e67b4ca,
+    type: 3}
