@@ -1,18 +1,17 @@
 ﻿//using LC_API.GameInterfaceAPI;
-using LethalLib.Modules;
+//using LethalLib.Modules;
 using PintoMod;
 using System.Collections;
 using System.Collections.Generic;
 using System.Xml.Linq;
 using TMPro;
 using UnityEngine;
-using HarmonyLib;
+//using HarmonyLib;
 using Unity.Netcode;
 using UnityEngine.UIElements.UIR;
 using System;
 using Random = UnityEngine.Random;
 using PintoMod.Assets.Scripts;
-using static UnityEngine.UIElements.StylePropertyAnimationSystem;
 using System.Linq;
 using System.ComponentModel;
 using System.IO;
@@ -425,15 +424,16 @@ public class PintoBoy : GrabbableObject
     [ServerRpc]
     void SpawnScreenServerRpc()
     {
-        Debug.Log("SpawnScreenServerRpc Called");
-        int currentId = Pinto_ModBase.Instance.Value.currentId;
-        PintoBoy[] boys = (PintoBoy[])FindObjectsByType(typeof(PintoBoy), FindObjectsSortMode.None);
-        for (int i = currentId; i < boys.Length + currentId; i++)
-        {
-            Debug.Log("SpawnScreenServerRpc Called");
-        }//
-        Pinto_ModBase.Instance.Value.currentId += boys.Length;
-        SpawnScreenClientRpc();
+        //TODO: REWRITE
+        //Debug.Log("SpawnScreenServerRpc Called");
+        //int currentId = Pinto_ModBase.Instance.Value.currentId;
+        //PintoBoy[] boys = (PintoBoy[])FindObjectsByType(typeof(PintoBoy), FindObjectsSortMode.None);
+        //for (int i = currentId; i < boys.Length + currentId; i++)
+        //{
+        //    Debug.Log("SpawnScreenServerRpc Called");
+        //}//
+        //Pinto_ModBase.Instance.Value.currentId += boys.Length;
+        //SpawnScreenClientRpc();
     }
 
     [ClientRpc]
@@ -495,7 +495,6 @@ public class PintoBoy : GrabbableObject
             Debug.Log("SetScreenRendTex: texRenderTex is null. Setting. cam:"+cam);
             texRenderTex = new RenderTexture(120, 120, 16);
 
-            // Step 1: Create a Render Texture
             texRenderTex.name = "PintoBoyScreen";
             texRenderTex.filterMode = FilterMode.Point;
 
@@ -505,11 +504,12 @@ public class PintoBoy : GrabbableObject
         if (matRenderTex == null)
         {
             Debug.Log("SetScreenRendTex: matRenderTex is null. Setting");
-            matRenderTex = Instantiate(Pinto_ModBase.matOnScreen);
-            // Step 3: Assign the Unique Render Texture to the Prefab Instance
+
+            //TODO: REWRITE
+            //matRenderTex = Instantiate(Pinto_ModBase.matOnScreen);
+            
             matRenderTex.SetTexture("_MainTex", texRenderTex);
             matRenderTex.mainTexture = texRenderTex;
-            // Step 4: Use Render Texture in Shader or Camera
 
         }
 
@@ -532,7 +532,8 @@ public class PintoBoy : GrabbableObject
             rendModelScreen = modelScreen.GetComponent<Renderer>();
         }
 
-        rendModelScreen.material = Pinto_ModBase.matOffScreen;
+        //TODO: REWRITE
+        //rendModelScreen.material = Pinto_ModBase.matOffScreen;
         ResetGame();
     }
 
