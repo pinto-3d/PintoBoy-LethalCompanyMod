@@ -1,32 +1,49 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using UnityEngine;
+﻿using UnityEngine;
 
 namespace PintoMod.Assets.Scripts
 {
     public class Pinto_ModBase
     {
-        public static Pinto_ModBase Instance;
+        public static Pinto_ModBase _instance;
+        public static Pinto_ModBase i
+        {
+            get
+            {
+                if(_instance == null)
+                {
+                    _instance = new Pinto_ModBase();
+                }
+                return _instance;
+            }
+        }
 
-        public static string fdAudioPath;
-        public static GameObject fdBrackenPrefab;
-        public static GameObject fdBunkerSpiderPrefab;
-        public static GameObject fdLootBugPrefab;
-        public static GameObject fdNutcrackerPrefab;
-        public static GameObject fdSnareFleaPrefab;
-        public static GameObject fdThumperPrefab;
+        public Material matOnScreen;
+        public Material matOffScreen;
 
-        public static string ljAudioPath;
-        public static GameObject ljSpiderPrefab;
-        public static GameObject ljLootbugPrefab;
-        public static GameObject ljSlimePrefab;
+        public string fdAudioPath;
+        public GameObject fdBrackenPrefab;
+        public GameObject fdBunkerSpiderPrefab;
+        public GameObject fdLootBugPrefab;
+        public GameObject fdNutcrackerPrefab;
+        public GameObject fdSnareFleaPrefab;
+        public GameObject fdThumperPrefab;
 
-        public static GameObject itemPintoBoyPrefab;
-        public static GameObject itemLJCartridgePrefab;
+        public string ljAudioPath;
+        public GameObject ljSpiderPrefab;
+        public GameObject ljLootbugPrefab;
+        public GameObject ljSlimePrefab;
 
+        public GameObject itemPintoBoyPrefab;
+        public GameObject itemLJCartridgePrefab;
+
+        public Pinto_ModBase()
+        {
+            if (_instance != null)
+            {
+                return;
+            }
+            _instance = this;
+        }
 
 
         public static AudioClip GetAudioClip(string path)

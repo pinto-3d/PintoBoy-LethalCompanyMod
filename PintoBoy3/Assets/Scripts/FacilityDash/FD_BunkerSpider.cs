@@ -17,7 +17,7 @@ namespace PintoMod.Assets.Scripts.FacilityDash
         void Awake()
         {
             Initialize();
-            acEntrance = Pinto_ModBase.GetAudioClip(Pinto_ModBase.fdAudioPath + "monster sounds/spider sound");
+            acEntrance = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.fdAudioPath + "monster sounds/spider sound");
         }
 
         public override void Initialize()

@@ -151,52 +151,48 @@ namespace PintoMod.Assets.Scripts.LethalJumpany
         float jumpForce = 8;
         bool jumping = false;
 
-        // Start is called before the first frame update
-        void Awake()
+        protected override void Awake()
         {
-            PintoAwake();
+            base.Awake();
 
-            acPlayerStep1 = Pinto_ModBase.GetAudioClip(Pinto_ModBase.ljAudioPath + "21_walk1 (player step 1)");
-            acPlayerStep2 = Pinto_ModBase.GetAudioClip(Pinto_ModBase.ljAudioPath + "22_walk2 (player step 2)");
-            acPlayerJump = Pinto_ModBase.GetAudioClip(Pinto_ModBase.ljAudioPath + "23_ladder (player land)");
+            acPlayerStep1 = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.ljAudioPath + "21_walk1 (player step 1)");
+            acPlayerStep2 = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.ljAudioPath + "22_walk2 (player step 2)");
+            acPlayerJump = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.ljAudioPath + "23_ladder (player land)");
+            acSnapNeck = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.ljAudioPath + "12_exchange (snap neck)");
+            acSnapNeckLand = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.ljAudioPath + "67_knock (fall after neck snap)");
+            acSpiderStep1 = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.ljAudioPath + "52_step1 (spider movement)");
+            acSpiderStep2 = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.ljAudioPath + "53_step2 (spider movement)");
+            acSpiderStep3 = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.ljAudioPath + "54_step3 (spider movement)");
+            acSpiderStep4 = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.ljAudioPath + "55_step4 (spider movement)");
+            acLootbugStep = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.ljAudioPath + "47_grass (lootbug movement)");
+            acSlimeStep = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.ljAudioPath + "30_triangle (slime movement)");
+            acConfirm = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.ljAudioPath + "59_confirm (start game)");
+            acNewHighscore = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.ljAudioPath + "24_levelclear (new highscore)");
+            acNoHighscore = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.ljAudioPath + "64_lose2 (no highscore)");
+            acBackgroundSong = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.ljAudioPath + "danger_streets");
+            if(acBackgroundSong != null)
+            {
+                backgroundMusicTime = acBackgroundSong.length;
+            }
 
-            acSnapNeck = Pinto_ModBase.GetAudioClip(Pinto_ModBase.ljAudioPath + "12_exchange (snap neck)");
-            acSnapNeckLand = Pinto_ModBase.GetAudioClip(Pinto_ModBase.ljAudioPath + "67_knock (fall after neck snap)");
-
-            acSpiderStep1 = Pinto_ModBase.GetAudioClip(Pinto_ModBase.ljAudioPath + "52_step1 (spider movement)");
-            acSpiderStep2 = Pinto_ModBase.GetAudioClip(Pinto_ModBase.ljAudioPath + "53_step2 (spider movement)");
-            acSpiderStep3 = Pinto_ModBase.GetAudioClip(Pinto_ModBase.ljAudioPath + "54_step3 (spider movement)");
-            acSpiderStep4 = Pinto_ModBase.GetAudioClip(Pinto_ModBase.ljAudioPath + "55_step4 (spider movement)");
-
-            acLootbugStep = Pinto_ModBase.GetAudioClip(Pinto_ModBase.ljAudioPath + "47_grass (lootbug movement)");
-
-            acSlimeStep = Pinto_ModBase.GetAudioClip(Pinto_ModBase.ljAudioPath + "30_triangle (slime movement)");
-
-            acConfirm = Pinto_ModBase.GetAudioClip(Pinto_ModBase.ljAudioPath + "59_confirm (start game)");
-
-            acNewHighscore = Pinto_ModBase.GetAudioClip(Pinto_ModBase.ljAudioPath + "24_levelclear (new highscore)");
-            acNoHighscore = Pinto_ModBase.GetAudioClip(Pinto_ModBase.ljAudioPath + "64_lose2 (no highscore)");
-
-            acBackgroundSong = Pinto_ModBase.GetAudioClip(Pinto_ModBase.ljAudioPath + "danger_streets");
-            backgroundMusicTime = acBackgroundSong.length;
-
-            spiderPrefab = Pinto_ModBase.ljSpiderPrefab;
-            lootbugPrefab = Pinto_ModBase.ljLootbugPrefab;
-            slimePrefab = Pinto_ModBase.ljSlimePrefab;
+            spiderPrefab = Pinto_ModBase.i.ljSpiderPrefab;
+            lootbugPrefab = Pinto_ModBase.i.ljLootbugPrefab;
+            slimePrefab = Pinto_ModBase.i.ljSlimePrefab;
 
             mainmenuWaitTimer = mainmenuWaitTime;
 
             //DisableChildren();
         }
 
-        void Update()
+        public override void Update()
         {
-            PintoBoyUpdate();
+            base.Update();
             if (jump)
             {
                 ButtonPress();
                 jump = false;
             }
+
         }
 
         public override void GameUpdate()
@@ -446,13 +442,13 @@ namespace PintoMod.Assets.Scripts.LethalJumpany
             switch (enemyType)
             {
                 case PintoEnemyType.Spider:
-                    newPrefab = Pinto_ModBase.ljSpiderPrefab.GetComponent<LJEnemy>();
+                    newPrefab = Pinto_ModBase.i.ljSpiderPrefab.GetComponent<LJEnemy>();
                     break;
                 case PintoEnemyType.Slime:
-                    newPrefab = Pinto_ModBase.ljSlimePrefab.GetComponent<LJEnemy>();
+                    newPrefab = Pinto_ModBase.i.ljSlimePrefab.GetComponent<LJEnemy>();
                     break;
                 case PintoEnemyType.Lootbug:
-                    newPrefab = Pinto_ModBase.ljLootbugPrefab.GetComponent<LJEnemy>();
+                    newPrefab = Pinto_ModBase.i.ljLootbugPrefab.GetComponent<LJEnemy>();
                     break;
             }
             return newPrefab;

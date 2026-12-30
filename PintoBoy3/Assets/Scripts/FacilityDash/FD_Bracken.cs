@@ -40,8 +40,8 @@ namespace PintoMod.Assets.Scripts.FacilityDash
             Health = 6;
             AttackSpeeed = 3f;
             AttackDamage = 5;
-            acEntrance = Pinto_ModBase.GetAudioClip(Pinto_ModBase.fdAudioPath + "monster sounds/Bracken found");
-            acAngered = Pinto_ModBase.GetAudioClip(Pinto_ModBase.fdAudioPath + "monster sounds/Bracken Angered");
+            acEntrance = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.fdAudioPath + "monster sounds/Bracken found");
+            acAngered = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.fdAudioPath + "monster sounds/Bracken Angered");
         }
 
         void Update()

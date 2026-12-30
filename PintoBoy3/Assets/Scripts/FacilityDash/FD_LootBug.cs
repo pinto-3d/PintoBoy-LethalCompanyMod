@@ -53,8 +53,8 @@ namespace PintoMod.Assets.Scripts.FacilityDash
             EnemyName = "Loot Bug";
             Health = 2;
             AttackSpeeed = 4;
-            acEntrance = Pinto_ModBase.GetAudioClip(Pinto_ModBase.fdAudioPath + "monster sounds/loot bug walk");
-            acAngered = Pinto_ModBase.GetAudioClip(Pinto_ModBase.fdAudioPath + "monster sounds/loot bug dead");
+            acEntrance = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.fdAudioPath + "monster sounds/loot bug walk");
+            acAngered = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.fdAudioPath + "monster sounds/loot bug dead");
         }
 
         public override void Attack(bool isAttackBlockedByHiding)

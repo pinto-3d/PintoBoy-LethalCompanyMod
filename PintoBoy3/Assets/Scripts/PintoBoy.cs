@@ -65,7 +65,7 @@ public class PintoBoy : GrabbableObject
 
 
     // Start is called before the first frame update
-    protected void PintoAwake()
+    protected virtual void Awake()
     {
         audioSource = this.GetComponent<AudioSource>();
 
@@ -76,7 +76,7 @@ public class PintoBoy : GrabbableObject
         Debug.Log($"{this.name} propColliders Length:"+propColliders.Length);
         Debug.Log($"{this.name} propColliders Length:" + propColliders.Length + ", item 0:" + propColliders[0]);
 
-        mainObjectRenderer = transform.Find("Model").GetComponent<MeshRenderer>();
+        mainObjectRenderer = GetComponent<MeshRenderer>();
         originalScale = new Vector3(0.25f, 0.25f, 0.25f);
         Debug.Log($"{this.name} mainObjectRenderer: {mainObjectRenderer.name}");
 
@@ -95,8 +95,8 @@ public class PintoBoy : GrabbableObject
         grabbableToEnemies = true;
 
         Debug.Log("scannode done");
-        modelScreen = transform.Find("Model/Screen").gameObject;
-        animButton = transform.Find("Model/Button").GetComponent<Animator>();
+        modelScreen = transform.Find("Screen").gameObject;
+        animButton = transform.Find("Button").GetComponent<Animator>();
 
         startFallingPosition = new Vector3(0, 0, 0);
         targetFloorPosition = new Vector3(0, 0, 0);
@@ -115,7 +115,7 @@ public class PintoBoy : GrabbableObject
     }
 
     // Update is called once per frame
-    protected void PintoBoyUpdate()
+    public override void Update()
     {
         base.Update();
         if (color.Value != Color.black)
@@ -415,7 +415,7 @@ public class PintoBoy : GrabbableObject
     void SpawnScreenServerRpc()
     {
         //TODO: REWRITE
-        //Debug.Log("SpawnScreenServerRpc Called");
+        Debug.Log("SpawnScreenServerRpc Called");
         //int currentId = Pinto_ModBase.Instance.Value.currentId;
         //PintoBoy[] boys = (PintoBoy[])FindObjectsByType(typeof(PintoBoy), FindObjectsSortMode.None);
         //for (int i = currentId; i < boys.Length + currentId; i++)
@@ -423,7 +423,7 @@ public class PintoBoy : GrabbableObject
         //    Debug.Log("SpawnScreenServerRpc Called");
         //}//
         //Pinto_ModBase.Instance.Value.currentId += boys.Length;
-        //SpawnScreenClientRpc();
+        SpawnScreenClientRpc();
     }
 
     [ClientRpc]
@@ -496,8 +496,8 @@ public class PintoBoy : GrabbableObject
             Debug.Log("SetScreenRendTex: matRenderTex is null. Setting");
 
             //TODO: REWRITE
-            //matRenderTex = Instantiate(Pinto_ModBase.matOnScreen);
-            
+            matRenderTex = Instantiate(Pinto_ModBase.i.matOnScreen);
+
             matRenderTex.SetTexture("_MainTex", texRenderTex);
             matRenderTex.mainTexture = texRenderTex;
 
@@ -523,7 +523,7 @@ public class PintoBoy : GrabbableObject
         }
 
         //TODO: REWRITE
-        //rendModelScreen.material = Pinto_ModBase.matOffScreen;
+        rendModelScreen.material = Pinto_ModBase.i.matOffScreen;
         ResetGame();
     }
 

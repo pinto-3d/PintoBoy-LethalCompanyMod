@@ -33,8 +33,8 @@ namespace PintoMod.Assets.Scripts.FacilityDash
             EnemyName = "Snare Flea";
             Health = 3;
             AttackSpeeed = 8;
-            acEntrance = Pinto_ModBase.GetAudioClip(Pinto_ModBase.fdAudioPath + "monster sounds/Snare Flea walk");
-            acAngered = Pinto_ModBase.GetAudioClip(Pinto_ModBase.fdAudioPath + "monster sounds/Snare Flea on head");
+            acEntrance = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.fdAudioPath + "monster sounds/Snare Flea walk");
+            acAngered = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.fdAudioPath + "monster sounds/Snare Flea on head");
         }
 
         void LateUpdate()

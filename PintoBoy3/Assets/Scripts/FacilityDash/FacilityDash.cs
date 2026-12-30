@@ -88,7 +88,6 @@ namespace PintoMod.Assets.Scripts.FacilityDash
         //public FDPlayerState playerState { get => _playerState; set { _playerState = value; } }
         FDHallwayState localHallwayState;
         //public FDHallwayState hallwayState;
-        public bool pressButton = false;
         public bool hideButton = false;
 
         public Transform trGameRoot;
@@ -207,25 +206,23 @@ namespace PintoMod.Assets.Scripts.FacilityDash
         public NetworkVariable<float> hallwayStateDistanceTraveled = new NetworkVariable<float>(default, NetworkVariableReadPermission.Everyone, NetworkVariableWritePermission.Owner);
         public NetworkVariable<FDHallwayState> nvHallwayState = new NetworkVariable<FDHallwayState>(default, NetworkVariableReadPermission.Everyone, NetworkVariableWritePermission.Owner);
         public NetworkVariable<FDPlayerState> nvPlayerState = new NetworkVariable<FDPlayerState>(default, NetworkVariableReadPermission.Everyone, NetworkVariableWritePermission.Owner);
-        private void Awake()
+        
+        protected override void Awake()
         {
-            PintoAwake();
+            base.Awake();
 
             Debug.Log("PintoBoy FD: FD Awake");
             mainmenuWaitTimer = mainmenuWaitTime;
 
-            acNewHighscore = Pinto_ModBase.GetAudioClip(Pinto_ModBase.fdAudioPath + "80_chaindone (highscore)");
-            acNoHighscore = Pinto_ModBase.GetAudioClip(Pinto_ModBase.fdAudioPath + "37_level (no highscore)");
-
-            acPlayerAttack = Pinto_ModBase.GetAudioClip(Pinto_ModBase.fdAudioPath + "12_exchange (player attack)");
-            acPlayerAttack2 = Pinto_ModBase.GetAudioClip(Pinto_ModBase.fdAudioPath + "78_arrowhit (player attack 2)");
-            acFacilityCleared = Pinto_ModBase.GetAudioClip(Pinto_ModBase.fdAudioPath + "28_jingle (Facility Cleared)");
-            acEnemyKilled = Pinto_ModBase.GetAudioClip(Pinto_ModBase.fdAudioPath + "57_drop (Enemy killed)");
-
-            acSong1 = Pinto_ModBase.GetAudioClip(Pinto_ModBase.fdAudioPath + "encounter");
-            acSong2 = Pinto_ModBase.GetAudioClip(Pinto_ModBase.fdAudioPath + "intruder_alert");
-
-            acSnapNeck = Pinto_ModBase.GetAudioClip(Pinto_ModBase.fdAudioPath + "monster sounds/Bracken snap neck");
+            acNewHighscore = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.fdAudioPath + "80_chaindone (highscore)");
+            acNoHighscore = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.fdAudioPath + "37_level (no highscore)");
+            acPlayerAttack = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.fdAudioPath + "12_exchange (player attack)");
+            acPlayerAttack2 = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.fdAudioPath + "78_arrowhit (player attack 2)");
+            acFacilityCleared = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.fdAudioPath + "28_jingle (Facility Cleared)");
+            acEnemyKilled = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.fdAudioPath + "57_drop (Enemy killed)");
+            acSong1 = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.fdAudioPath + "encounter");
+            acSong2 = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.fdAudioPath + "intruder_alert");
+            acSnapNeck = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.fdAudioPath + "monster sounds/Bracken snap neck");
 
             Debug.Log("PintoBoy FD: Loaded Audio.");
 
@@ -281,16 +278,10 @@ namespace PintoMod.Assets.Scripts.FacilityDash
             //ChangeBodyColor(Color.red);
         }
 
-        // Start is called before the first frame update
-        void Start()
-        {
-
-        }
-
         // Update is called once per frame
-        void Update()
+        public override void Update()
         {
-            PintoBoyUpdate();
+            base.Update();
             if (pressButton)
             {
                 ButtonPress();
@@ -1057,26 +1048,26 @@ namespace PintoMod.Assets.Scripts.FacilityDash
             switch (enemyType)
             {
                 case FDEnemyType.Bracken:
-                    newPrefab = Pinto_ModBase.fdBrackenPrefab.GetComponent<FD_Enemy>();
+                    newPrefab = Pinto_ModBase.i.fdBrackenPrefab.GetComponent<FD_Enemy>();
                     break;
                 case FDEnemyType.BunkerSpider:
-                    newPrefab = Pinto_ModBase.fdBunkerSpiderPrefab.GetComponent<FD_Enemy>();
+                    newPrefab = Pinto_ModBase.i.fdBunkerSpiderPrefab.GetComponent<FD_Enemy>();
                     break;
                 case FDEnemyType.LootBug:
-                    newPrefab = Pinto_ModBase.fdLootBugPrefab.GetComponent<FD_Enemy>();
+                    newPrefab = Pinto_ModBase.i.fdLootBugPrefab.GetComponent<FD_Enemy>();
                     break;
                 case FDEnemyType.Nutcracker:
-                    newPrefab = Pinto_ModBase.fdNutcrackerPrefab.GetComponent<FD_Enemy>();
+                    newPrefab = Pinto_ModBase.i.fdNutcrackerPrefab.GetComponent<FD_Enemy>();
                     break;
                 case FDEnemyType.SnareFlea:
-                    newPrefab = Pinto_ModBase.fdSnareFleaPrefab.GetComponent<FD_Enemy>();
+                    newPrefab = Pinto_ModBase.i.fdSnareFleaPrefab.GetComponent<FD_Enemy>();
                     break;
                 case FDEnemyType.Thumper:
-                    newPrefab = Pinto_ModBase.fdThumperPrefab.GetComponent<FD_Enemy>();
+                    newPrefab = Pinto_ModBase.i.fdThumperPrefab.GetComponent<FD_Enemy>();
                     break;
                 default:
                     Debug.Log("PintoBoy FD: EnumToEnemy failed. Results:"+enemyType.ToString()+". Spawning Thumper");
-                    newPrefab = Pinto_ModBase.fdThumperPrefab.GetComponent<FD_Enemy>();
+                    newPrefab = Pinto_ModBase.i.fdThumperPrefab.GetComponent<FD_Enemy>();
                     break;
             }
             return newPrefab;
