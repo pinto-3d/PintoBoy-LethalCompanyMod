@@ -4,7 +4,7 @@
 PlayerSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 26
-  productGUID: 45eae0fd0921fe7419c7fbf09470ebbb
+  productGUID: 105f302077df7a84fb8d74c7c9a34093
   AndroidProfiler: 0
   AndroidFilterTouchesWhenObscured: 0
   AndroidEnableSustainedPerformanceMode: 0
@@ -13,7 +13,7 @@ PlayerSettings:
   useOnDemandResources: 0
   accelerometerFrequency: 60
   companyName: DefaultCompany
-  productName: PintoBoy3
+  productName: PintoBoy
   defaultCursor: {fileID: 0}
   cursorHotspot: {x: 0, y: 0}
   m_SplashScreenBackgroundColor: {r: 0.13725491, g: 0.12156863, b: 0.1254902, a: 1}
@@ -851,14 +851,14 @@ PlayerSettings:
   apiCompatibilityLevelPerPlatform: {}
   m_RenderingPath: 1
   m_MobileRenderingPath: 1
-  metroPackageName: PintoBoy3
+  metroPackageName: PintoBoy
   metroPackageVersion: 
   metroCertificatePath: 
   metroCertificatePassword: 
   metroCertificateSubject: 
   metroCertificateIssuer: 
   metroCertificateNotAfter: 0000000000000000
-  metroApplicationDescription: PintoBoy3
+  metroApplicationDescription: PintoBoy
   wsaImages: {}
   metroTileShortName: 
   metroTileShowName: 0
@@ -928,10 +928,10 @@ PlayerSettings:
   apiCompatibilityLevel: 6
   activeInputHandler: 1
   windowsGamepadBackendHint: 0
-  cloudProjectId: a5360c94-0a65-4883-a2a6-671adae40c2a
+  cloudProjectId: 3ce31d0f-d8f3-4b5a-a56b-568c3fe506de
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
-  projectName: PintoBoy3 2026-12-23_05-00-18
+  projectName: PintoBoy
   organizationId: pintobeaned
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0

@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: LethalCompanyPluginSettings
   m_EditorClassIdentifier: 
   _stats:
-    infiniteHealth: 0
-    infiniteStamina: 0
+    infiniteHealth: 1
+    infiniteStamina: 1
   _skipIntro:
-    target: 0
+    target: 2
     saveFileIndex: 0
     resetSaveFile: 0
   _terminal:
-    skipIntro: 0
+    skipIntro: 1
     startingCreditsEnabled: 0
     startingCredits: 0
   _moon:

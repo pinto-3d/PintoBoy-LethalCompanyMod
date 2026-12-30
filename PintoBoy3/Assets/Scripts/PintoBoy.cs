@@ -1,23 +1,13 @@
 ﻿//using LC_API.GameInterfaceAPI;
 //using LethalLib.Modules;
-using PintoMod;
 using System.Collections;
-using System.Collections.Generic;
-using System.Xml.Linq;
-using TMPro;
 using UnityEngine;
 //using HarmonyLib;
 using Unity.Netcode;
-using UnityEngine.UIElements.UIR;
 using System;
 using Random = UnityEngine.Random;
 using PintoMod.Assets.Scripts;
 using System.Linq;
-using System.ComponentModel;
-using System.IO;
-//using System.Numerics;
-
-
 
 public enum FadeState
 {

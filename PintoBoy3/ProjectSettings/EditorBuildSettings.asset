@@ -7,61 +7,61 @@ EditorBuildSettings:
   m_Scenes:
   - enabled: 1
     path: Assets/LethalCompany/Game/Scenes/InitSceneLaunchOptions.unity
-    guid: 2d5228f51f695034abee17c179beb56a
+    guid: 1177b46351d6e90429d8f39e0a72640c
   - enabled: 1
     path: Assets/LethalCompany/Game/Scenes/ColdOpen1.unity
-    guid: 9ab961a6accc3e84f9aa265d9ecf27b6
+    guid: ab92fec8a38c03b4290a2a8c408c051d
   - enabled: 1
     path: Assets/LethalCompany/Game/Scenes/ColdOpen2.unity
-    guid: 91d429fd81181d74b9273ad457656ecf
+    guid: d368ff2ca78c6d349af636114a564b0b
   - enabled: 1
     path: Assets/LethalCompany/Game/Scenes/CompanyBuilding.unity
-    guid: c85634eb64ae36b4c9d6c6c6bbad671d
+    guid: 4f45ad583b0a9f74c95d62cf8f91a112
   - enabled: 1
     path: Assets/LethalCompany/Game/Scenes/InitScene.unity
-    guid: 267ac498700c34e4281e968acb6a2827
+    guid: 8a9da2177ce0c8f4ca3a74723aaa3dc4
   - enabled: 1
     path: Assets/LethalCompany/Game/Scenes/InitSceneLANMode.unity
-    guid: f79140c874dc2e248a6b08c25f241f2d
+    guid: fc5ddcd39c96b474a9fd9e93d2aee71d
   - enabled: 1
     path: Assets/LethalCompany/Game/Scenes/Level1Experimentation.unity
-    guid: 79a8ba41012004344822962e047cb397
+    guid: e1aeb2e1f4d38c64dbfc56237b537ddc
   - enabled: 1
     path: Assets/LethalCompany/Game/Scenes/Level2Assurance.unity
-    guid: 1b1a8d4b3a1416f429830e5170f705cc
+    guid: 78251003054094641931afce34891ec2
   - enabled: 1
     path: Assets/LethalCompany/Game/Scenes/Level3Vow.unity
-    guid: 3489b64dd8c8a9d4fbe0c0e16b1655e4
+    guid: 6fe2ec6d39c7f7949b878415e130b49c
   - enabled: 1
     path: Assets/LethalCompany/Game/Scenes/Level4March.unity
-    guid: a2ecfc627cd6e784bbee83989664c96e
+    guid: 014fd148d55d32948b1d2ad0a1864b7c
   - enabled: 1
     path: Assets/LethalCompany/Game/Scenes/Level5Rend.unity
-    guid: 152e1a0d4f087e948aea58bc2886a59b
+    guid: 9c5c19e94daa4ae458670ac08b6f71c8
   - enabled: 1
     path: Assets/LethalCompany/Game/Scenes/Level6Dine.unity
-    guid: 7227b314105036445bbc1be8738e0aa6
+    guid: 19f85a11b4d27714c84454add59ba7d1
   - enabled: 1
     path: Assets/LethalCompany/Game/Scenes/Level7Offense.unity
-    guid: 290fd6bde42b2844098bac33b9ed34b5
+    guid: 95b0d58d499954a45b6b7f0467843ba0
   - enabled: 1
     path: Assets/LethalCompany/Game/Scenes/Level8Titan.unity
-    guid: 254d0bdece2ab614a9b132f8a658d8d9
+    guid: 14216fbfed9ae2642aea82cc65856ea5
   - enabled: 1
     path: Assets/LethalCompany/Game/Scenes/Level9Artifice.unity
-    guid: 2a3c902e6936098489adf5b353d13476
+    guid: c0150b61a996c7d47b90564acfd5b908
   - enabled: 1
     path: Assets/LethalCompany/Game/Scenes/Level10Adamance.unity
-    guid: 348f0930743133445845d7b662d0ff54
+    guid: 0fd2c379167dfc04893027c5a773df3a
   - enabled: 1
     path: Assets/LethalCompany/Game/Scenes/Level11Embrion.unity
-    guid: 855c549414be32a4eae2c2d1180e33f2
+    guid: cbfc872387f3b1b46a5a204949bb11a4
   - enabled: 1
     path: Assets/LethalCompany/Game/Scenes/MainMenu.unity
-    guid: cb591db7368cae24aba06a72c15acbbe
+    guid: a22d2f58b7d473d4dae5a90aba777af0
   - enabled: 1
     path: Assets/LethalCompany/Game/Scenes/SampleSceneRelay.unity
-    guid: 2e1a2c682332318429a6b75f03945954
+    guid: efe10cc372617a54097235ec6ad4229f
   m_configObjects:
-    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 573cea9c98ea0844091fcfbca4ca7a31,
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: f964a4a23b3092941b920b297d116dec,
       type: 3}

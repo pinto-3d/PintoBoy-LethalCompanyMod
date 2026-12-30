@@ -1,111 +1,111 @@
 {
-  "StartTime": "2026-12-22T23:09:37.1974594-06:00",
-  "EndTime": "2026-12-22T23:23:01.8617234-06:00",
-  "ElapsedSeconds": 239.47702100000006,
+  "StartTime": "2026-12-29T21:29:38.51137-06:00",
+  "EndTime": "2026-12-29T21:46:48.3441886-06:00",
+  "ElapsedSeconds": 278.0953770000001,
   "Results": [
     {
       "fullName": "Nomnom.UnityProjectPatcher.Editor.Steps.GenerateDefaultProjectStructureStep",
-      "elapsedSeconds": 0.0156401
+      "elapsedSeconds": 0.0166081
     },
     {
       "fullName": "Nomnom.UnityProjectPatcher.Editor.Steps.ImportTextMeshProStep",
-      "elapsedSeconds": 0.2873284
+      "elapsedSeconds": 0.31811059999999997
     },
     {
       "fullName": "Nomnom.UnityProjectPatcher.Editor.Steps.GenerateGitIgnoreStep",
-      "elapsedSeconds": 0.0151177
+      "elapsedSeconds": 0.013625799999999999
     },
     {
       "fullName": "Nomnom.UnityProjectPatcher.Editor.Steps.GenerateReadmeStep",
-      "elapsedSeconds": 0.0070894
+      "elapsedSeconds": 0.0080327
     },
     {
       "fullName": "Nomnom.UnityProjectPatcher.Editor.Steps.PackagesInstallerStep",
-      "elapsedSeconds": 20.8126322
+      "elapsedSeconds": 22.8437397
     },
     {
       "fullName": "Nomnom.UnityProjectPatcher.Editor.Steps.EnableNewInputSystemStep",
-      "elapsedSeconds": 70.5660469
+      "elapsedSeconds": 37.081152599999996
     },
     {
       "fullName": "Nomnom.UnityProjectPatcher.Editor.Steps.CacheProjectCatalogueStep",
-      "elapsedSeconds": 12.3353668
+      "elapsedSeconds": 44.5428353
     },
     {
       "fullName": "Nomnom.UnityProjectPatcher.Editor.Steps.AssetRipperStep",
-      "elapsedSeconds": 83.2330089
+      "elapsedSeconds": 83.1297235
     },
     {
       "fullName": "Nomnom.UnityProjectPatcher.Editor.Steps.MoveFilesInExportStep",
-      "elapsedSeconds": 0.0176997
+      "elapsedSeconds": 0.0220844
     },
     {
       "fullName": "Nomnom.UnityProjectPatcher.Editor.Steps.StripNGOGeneratedCodeStep",
-      "elapsedSeconds": 1.6570041
+      "elapsedSeconds": 4.9800961
     },
     {
       "fullName": "Nomnom.UnityProjectPatcher.Editor.Steps.CopyGamePluginsStep",
-      "elapsedSeconds": 0.032432499999999996
+      "elapsedSeconds": 0.043938
     },
     {
       "fullName": "Nomnom.UnityProjectPatcher.Editor.Steps.CopyExplicitScriptFolderStep",
-      "elapsedSeconds": 0.022614799999999997
+      "elapsedSeconds": 0.0240085
     },
     {
       "fullName": "Nomnom.UnityProjectPatcher.Editor.Steps.EnableUnsafeCodeStep",
-      "elapsedSeconds": 0.1680495
+      "elapsedSeconds": 0.38129169999999996
     },
     {
       "fullName": "Nomnom.UnityProjectPatcher.Editor.Steps.GuidRemapperStep",
-      "elapsedSeconds": 27.4534798
+      "elapsedSeconds": 54.7802
     },
     {
       "fullName": "Nomnom.UnityProjectPatcher.Editor.Steps.CopyAssetRipperExportToProjectStep",
-      "elapsedSeconds": 6.6565902999999995
+      "elapsedSeconds": 9.1572841
     },
     {
       "fullName": "Nomnom.UnityProjectPatcher.Editor.Steps.MigrateProjectMaterialsStep",
-      "elapsedSeconds": 6.1879181999999995
+      "elapsedSeconds": 8.0427798
     },
     {
       "fullName": "Nomnom.UnityProjectPatcher.Editor.Steps.FixInputSystemAssetsStep",
-      "elapsedSeconds": 0.4195719
+      "elapsedSeconds": 0.58956659999999994
     },
     {
       "fullName": "Nomnom.UnityProjectPatcher.Editor.Steps.FixProjectFileIdsStep",
-      "elapsedSeconds": 0.60124009999999994
+      "elapsedSeconds": 1.4797179
     },
     {
       "fullName": "Nomnom.UnityProjectPatcher.Editor.Steps.InjectHDRPAssetsStep",
-      "elapsedSeconds": 0.0558539
+      "elapsedSeconds": 0.0741744
     },
     {
       "fullName": "Nomnom.UnityProjectPatcher.Editor.Steps.PatchLDRTexturesStep",
-      "elapsedSeconds": 2.9939176
+      "elapsedSeconds": 3.4682184
     },
     {
       "fullName": "Nomnom.UnityProjectPatcher.Editor.Steps.PatchDiageticAudioMixersStep",
-      "elapsedSeconds": 0.0572873
+      "elapsedSeconds": 0.0663648
     },
     {
       "fullName": "Nomnom.UnityProjectPatcher.Editor.Steps.ChangeSceneListStep",
-      "elapsedSeconds": 0.0326262
+      "elapsedSeconds": 0.0406613
     },
     {
       "fullName": "Nomnom.UnityProjectPatcher.Editor.Steps.SortAssetTypesSteps",
-      "elapsedSeconds": 6.5185739
+      "elapsedSeconds": 7.6139053
     },
     {
       "fullName": "Nomnom.UnityProjectPatcher.Editor.Steps.RestartEditorStep",
-      "elapsedSeconds": 0.0
+      "elapsedSeconds": 0.0010011
     },
     {
       "fullName": "Nomnom.UnityProjectPatcher.Editor.Steps.ChangeGameViewResolutionStep",
-      "elapsedSeconds": 0.0191555
+      "elapsedSeconds": 0.0253071
     },
     {
       "fullName": "Nomnom.UnityProjectPatcher.Editor.Steps.OpenSceneStep",
-      "elapsedSeconds": 0.3107753
+      "elapsedSeconds": 0.35094919999999996
     }
   ]
 }
