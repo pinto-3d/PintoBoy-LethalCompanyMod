@@ -1,0 +1,478 @@
+ManifestFileVersion: 0
+CRC: 920111397
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 408bfd6f1e81bb504dd38ff0fc9782bb
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 8680bf0cc2e24b65acaf4f7603faf88d
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 408bfd6f1e81bb504dd38ff0fc9782bb
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 20
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 50
+  Script: {instanceID: 0}
+- Class: 60
+  Script: {instanceID: 0}
+- Class: 61
+  Script: {instanceID: 0}
+- Class: 65
+  Script: {instanceID: 0}
+- Class: 70
+  Script: {instanceID: 0}
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 82
+  Script: {instanceID: 0}
+- Class: 83
+  Script: {instanceID: 0}
+- Class: 84
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: 5a0c4becf5b162e4aa762f0d08046e3e, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0f6117997e540fd488e9a2e9f41d3db7, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 23c1ce4fb46143f46bc5cb5224c934f6, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: c30496d6ae6d6f907456e10a94e01ec6, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 3c36d0a92cbb1f26a39169ef0eae393a, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: dc42784cf147c0c48a680349fa168899, type: 3}
+- Class: 114
+  Script: {fileID: 466683445, guid: 9314710edc56d494ea2ca404942c4a0d, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 6bca949f36512034e95bae2e8628ebb3, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d5a57f767e5e46a458fc5d3c628d0cbb, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 454bb912fc954a6537a1657faec524ef, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 3de7fe2d19a863d1f310540d1b74a9cc, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 6dfc8ec6aebac6665d9781d273993f23, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 86fe8f3fc59dc06ea6b45a1bbee64682, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 3f96b1d166d19b209697e35b35d65c76, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 3cf5a44414476512e00c3e7a2569a919, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: eef129d5e40c07af534a8e24da6b5c16, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 128
+  Script: {instanceID: 0}
+- Class: 212
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+- Class: 222
+  Script: {instanceID: 0}
+- Class: 223
+  Script: {instanceID: 0}
+- Class: 224
+  Script: {instanceID: 0}
+- Class: 241
+  Script: {instanceID: 0}
+- Class: 243
+  Script: {instanceID: 0}
+- Class: 245
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers:
+- AssemblyName: Assembly-CSharp
+  ClassName: Battery
+- AssemblyName: Unity.Netcode.Runtime
+  ClassName: Unity.Netcode.NetworkVariable`1[System.Int32]
+- AssemblyName: Unity.Netcode.Runtime
+  ClassName: Unity.Netcode.NetworkVariable`1[System.Single]
+- AssemblyName: Unity.Netcode.Runtime
+  ClassName: Unity.Netcode.NetworkVariable`1[UnityEngine.Color32]
+- AssemblyName: Unity.RenderPipelines.Core.Runtime
+  ClassName: UnityEngine.Rendering.BitArray128
+- AssemblyName: Unity.RenderPipelines.HighDefinition.Runtime
+  ClassName: UnityEngine.Rendering.HighDefinition.FrameSettings
+- AssemblyName: Unity.RenderPipelines.HighDefinition.Runtime
+  ClassName: UnityEngine.Rendering.HighDefinition.FrameSettingsOverrideMask
+- AssemblyName: Unity.RenderPipelines.HighDefinition.Runtime
+  ClassName: UnityEngine.Rendering.HighDefinition.HDPhysicalCamera
+- AssemblyName: Unity.RenderPipelines.HighDefinition.Runtime
+  ClassName: UnityEngine.Rendering.HighDefinition.ObsoleteFrameSettings
+- AssemblyName: Unity.RenderPipelines.HighDefinition.Runtime
+  ClassName: UnityEngine.Rendering.HighDefinition.ObsoleteLightLoopSettings
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.PersistentCallGroup
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.UnityEvent`1[LJEnemy]
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.MaskableGraphic/CullStateChangedEvent
+- AssemblyName: com.github.teamxiaolan.dawnlib.dusk
+  ClassName: Dusk.ShopItemPreset
+- AssemblyName: com.github.teamxiaolan.dawnlib.dusk
+  ClassName: Dusk.Weights.NamespacedConfigWeight
+- AssemblyName: com.github.teamxiaolan.dawnlib
+  ClassName: Dawn.NamespacedKey
+Assets:
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/menus/Main Menu_Selected.anim
+- Assets/PintoBoyAssets/Lethal Jumpany/Audio/64_lose2 (no highscore).ogg
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/Loot Bug_Attack.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/ExitHallway 8.anim
+- Assets/PintoBoyAssets/Lethal Jumpany/Audio/55_step4 (spider movement).ogg
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/menus/Fade_On.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/ui/UI_2.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/HallwayEnter_7.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/ui/Stamina_0.asset
+- Assets/PintoBoyAssets/Model/Materials/Lower front.mat
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/Snare Flea_Idle.anim
+- Assets/PintoBoyAssets/Facility Dash/audio/intruder_alert.ogg
+- Assets/PintoBoyAssets/Facility Dash/sprites/weapons/Shovel_Dead.anim
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/employee/Employee.png
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/slime/Slime_0.asset
+- Assets/PintoBoyAssets/Lethal Jumpany/Audio/52_step1 (spider movement).ogg
+- Assets/PintoBoyAssets/Facility Dash/sprites/FDGame_Dead.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/Hallway.png
+- Assets/PintoBoyAssets/Facility Dash/audio/17_drop (hit sound).ogg
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/HallwayExitEnter_14.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/main menu/TitleScreen_7.asset
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/loot bug/Lj Loot Bug.controller
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/Snare Flea_1.asset
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/loot bug/Lj Loot Bug_1.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/ui/Buttons_2.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/FDGame_Idle.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/weapons/aWeapon_Dead.anim
+- Assets/PintoBoyAssets/Insert Game.png
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/Loot Bug.controller
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/employee/EmployeeDeath_2.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/EnterHallway 1.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/HallwayEnter_4.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/Bunker Spider.asset
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/employee/2DEmployee_Death.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/main menu/TitleScreen_19.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/main menu/FD_TitleScreen.controller
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/ExitHallway 17.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/weapons/aWeapon_Idle.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/weapons/Shovel_4.asset
+- Assets/PintoBoyAssets/Facility Dash/audio/12_exchange (player attack).ogg
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/background/RailingGround_2.asset
+- Assets/PintoBoyAssets/Facility Dash/audio/monster sounds/Crack Neck.ogg
+- Assets/PintoBoyAssets/Lethal Jumpany/LJCartridge icon.png
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/Nutcracker_1.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/weapons/Shovel_5.asset
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/background/RailingGround_0.asset
+- Assets/PintoBoyAssets/Facility Dash/audio/encounter.ogg
+- Assets/PintoBoyAssets/Facility Dash/FacilityDashCartridge.png
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/employee/2DEmployee_Jump.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/EnterHallway 6.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/main menu/TitleScreen_1.asset
+- Assets/PintoBoyAssets/Model/VCR_OSD_MONO_1.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/main menu/TitleScreen_2.asset
+- Assets/PintoBoyAssets/Font/3270Condensed-Regular SDF Atlas.png
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/Loot Bug_1.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/ui/PlayerHealth 0.anim
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/menus/Fade_Out.anim
+- Assets/PintoBoyAssets/Model/Materials/Cartridge.mat
+- Assets/PintoBoyAssets/Facility Dash/sprites/ui/PlayerHealth 2.anim
+- Assets/PintoBoyAssets/item icon.png
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/employee/EmployeeDeath_4.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/FDGame_BrackenDeath.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/ui/UI_3.asset
+- Assets/PintoBoyAssets/Model/Materials/Darkness.mat
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/slime/Slime_3.asset
+- Assets/PintoBoyAssets/Facility Dash/audio/monster sounds/Snare Flea on head.ogg
+- Assets/PintoBoyAssets/Facility Dash/sprites/ui/UI_0.asset
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/loot bug/Lj Loot Bug.png
+- Assets/PintoBoyAssets/Lethal Jumpany/Audio/24_levelclear (new highscore).ogg
+- Assets/PintoBoyAssets/Facility Dash/sprites/main menu/TitleScreen_17.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/default/FDEnemy.controller
+- Assets/PintoBoyAssets/Facility Dash/sprites/main menu/TitleScreen_11.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/weapons/aWeapon.controller
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/bracken/Lj Bracken_Kill11.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/Snare Flea.prefab
+- Assets/PintoBoyAssets/Lethal Jumpany/Audio/67_knock (fall after neck snap).ogg
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/spider/Spider_1.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/ui/PlayerStamina 4.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/main menu/TitleScreen_21.asset
+- Assets/PintoBoyAssets/Lethal Jumpany/LJGame.prefab
+- Assets/PintoBoyAssets/Facility Dash/sprites/ui/PlayerStamina 1.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/EnterHallway 0.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/ExitHallway 16.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/ui/Buttons_5.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/weapons/Shovel_Hit.anim
+- Assets/PintoBoyAssets/PintoBoyDisplay.prefab
+- Assets/PintoBoyAssets/Facility Dash/sprites/ui/Buttons.png
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/background/RailingGround_Scroll.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/Hallway_5.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/weapons/Shovel_Idle Deep.anim
+- Assets/PintoBoyAssets/Facility Dash/audio/monster sounds/Bracken Angered.ogg
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/slime/Slime.png
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/Hallway 0.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/HallwayEnter_1.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/main menu/TitleScreen_8.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/Snare Flea_0.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/HallwayEnter_2.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/Hallway 3.anim
+- Assets/PintoBoyAssets/Facility Dash/audio/monster sounds/loot bug walk.ogg
+- Assets/PintoBoyAssets/Facility Dash/sprites/main menu/Idle.anim
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/employee/Run3.asset
+- Assets/PintoBoyAssets/Lethal Jumpany/Audio/30_triangle (slime movement).ogg
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/menus/Main Menu_Static.anim
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/menus/Fade_In.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/main menu/TitleScreen_5.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/weapons/Shovel_0.asset
+- Assets/PintoBoyAssets/Facility Dash/audio/monster sounds/spider sound.ogg
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/HallwayExitEnter_11.asset
+- Assets/PintoBoyAssets/Font/3270Condensed-Regular.otf
+- Assets/PintoBoyAssets/Facility Dash/sprites/main menu/TitleScreen_4.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/default/FDEnemy_Attack.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/ui/PlayerStamina 3.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/ui/Buttons_8.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/ui/Buttons_0.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/HallwayExitEnter_9.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/ui/Stamina_3.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/HallwayExitEnter_10.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/ExitHallway 10.anim
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/employee/EmployeeDeath_6.asset
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/spider/Spider.png
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/menus/Fade_Off.anim
+- Assets/PintoBoyAssets/Facility Dash/cartridgeFacilityDash.prefab
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/Bunker Spider.prefab
+- Assets/PintoBoyAssets/Facility Dash/sprites/ui/Stamina.png
+- Assets/PintoBoyAssets/Lethal Jumpany/Audio/54_step3 (spider movement).ogg
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/employee/Run2.asset
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/spider/Spider_0.asset
+- Assets/PintoBoyAssets/Model/console body.png
+- Assets/PintoBoyAssets/Facility Dash/sprites/FDGame_Hide.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/main menu/TitleScreen_13.asset
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/spider/Spider_Walk.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/Hallway_2.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/Loot Bug.png
+- Assets/PintoBoyAssets/Facility Dash/sprites/main menu/TitleScreen_9.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/HallwayExitEnter_15.asset
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/bracken/Lj Bracken_Kill.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/weapons/Shovel_Idle Down.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/ExitHallway 12.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/ExitHallway 13.anim
+- Assets/PintoBoyAssets/Facility Dash/audio/78_arrowhit (player attack 2).ogg
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/slime/Slime_Idle.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/Hallway 5.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/main menu/TitleScreen_0.asset
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/background/RailingGround_1.asset
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/bracken/Lj Bracken_Run1.asset
+- Assets/PintoBoyAssets/Facility Dash/audio/80_chaindone (highscore).ogg
+- Assets/PintoBoyAssets/Font/3270Condensed-Regular SDF Material.mat
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/menus/Fade.controller
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/Hallway_1.asset
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/slime/Lj Slime.prefab
+- Assets/PintoBoyAssets/Lethal Jumpany/Audio/47_grass (lootbug movement).ogg
+- Assets/PintoBoyAssets/Lethal Jumpany/Audio/danger_streets.ogg
+- Assets/PintoBoyAssets/Facility Dash/sprites/ui/PlayerStamina 2.anim
+- Assets/PintoBoyAssets/Lethal Jumpany/Cartridge.asset
+- Assets/PintoBoyAssets/Lethal Jumpany/Audio/12_exchange (snap neck).ogg
+- Assets/PintoBoyAssets/Facility Dash/audio/monster sounds/shotgun.ogg
+- Assets/PintoBoyAssets/Font/VCR_OSD_MONO_1.001.ttf
+- Assets/PintoBoyAssets/Model/Pintoboy.fbx
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/spider/Lj Spider.prefab
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/Hallway_3.asset
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/bracken/Lj Bracken_Kill22.asset
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/loot bug/Lj Loot Bug_Idle.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/ui/UI_1.asset
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/employee/EmployeeDeath_7.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/ui/PlayerStamina 0.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/HallwayExitEnter.png
+- Assets/PintoBoyAssets/Lethal Jumpany/Audio/23_ladder (player land).ogg
+- Assets/PintoBoyAssets/Facility Dash/sprites/weapons/Shovel_1.asset
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/bracken/Lj Bracken_Run0.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/ui/PlayerHealth 1.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/Loot Bug.prefab
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/Thumper.asset
+- Assets/PintoBoyAssets/Facility Dash/audio/monster sounds/nutcracker mad.ogg
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/HallwayEnter_3.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/Hallway.controller
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/Hallway Hide.png
+- Assets/PintoBoyAssets/Facility Dash/sprites/ui/Buttons_7.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/Snare Flea.png
+- Assets/PintoBoyAssets/Facility Dash/sprites/ui/Buttons_Wait.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/Bunker Spider.png
+- Assets/PintoBoyAssets/Facility Dash/sprites/ui/PlayerHealth 3.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/weapons/Shovel_Walk.anim
+- Assets/PintoBoyAssets/Model/console logo.png
+- Assets/PintoBoyAssets/Facility Dash/audio/monster sounds/Snare Flea walk.ogg
+- Assets/PintoBoyAssets/Facility Dash/audio/monster sounds/loot bug dead.ogg
+- Assets/PintoBoyAssets/Facility Dash/sprites/ui/Buttons_HideLoop.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/Hallway_0.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/Hallway_4.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/main menu/TitleScreen_14.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/Loot Bug_0.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/Nutcracker_Idle.anim
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/menus/Main Menu_1.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/Hallway 4.anim
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/background/RailingGround.controller
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/bracken/Lj Bracken_Kill21.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/ui/Buttons_Blank.anim
+- Assets/PintoBoyAssets/Facility Dash/Facility Dash.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/HallwayExitEnter_12.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/ui/Stamina_2.asset
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/loot bug/Lj Loot Bug_3.asset
+- Assets/PintoBoyAssets/Facility Dash/audio/67_knock (Player hit).ogg
+- Assets/PintoBoyAssets/Facility Dash/sprites/ui/PlayerStamina.controller
+- Assets/PintoBoyAssets/Lethal Jumpany/Audio/21_walk1 (player step 1).ogg
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/employee/EmployeeDeath_3.asset
+- Assets/PintoBoyAssets/Model/Materials/Body.mat
+- Assets/PintoBoyAssets/Facility Dash/audio/monster sounds/thumper yell.ogg
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/Thumper.png
+- Assets/PintoBoyAssets/Model/DisplayMaterial.mat
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/ExitHallway 9.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/Bracken_Idle.anim
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/employee/2DEmployee.controller
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/menus/Main Menu.png
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/loot bug/Lj Loot Bug_0.asset
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/loot bug/Lj Loot Bug_2.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/main menu/TitleScreen_18.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/main menu/TitleScreen_3.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/Nutcracker.prefab
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/Hallway 1.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/ExitHallway 14.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/HallwayExitEnter_16.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/default/FDEnemy_GotHit.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/main menu/TitleScreen_15.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/Bracken_0.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/ui/Buttons_HideStart.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/HallwayEnter_0.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/Bracken_Attack.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/weapons/Shovel_2.asset
+- Assets/PintoBoyAssets/Model/3270Condensed-Regular SDF.asset
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/employee/Run1.asset
+- Assets/PintoBoyAssets/Font/VCR_OSD_MONO_1 Atlas.png
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/EnterHallway 3.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/Bracken.controller
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/background/RailingGround.png
+- Assets/PintoBoyAssets/Facility Dash/sprites/ui/PlayerHealth.controller
+- Assets/PintoBoyAssets/Model/Materials/Pinto Red.mat
+- Assets/PintoBoyAssets/Lethal Jumpany/modelCartridgeLethalJumpany.prefab
+- Assets/PintoBoyAssets/Facility Dash/sprites/main menu/TitleScreen_23.asset
+- Assets/PintoBoyAssets/Model/Cartridge.png
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/EnterHallway 5.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/HallwayExitEnter_13.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/EnterHallway 2.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/Nutcracker.png
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/bracken/Lj Bracken_Run3.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/main menu/TitleScreen.png
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/bracken/Lj Bracken_Run.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/Snare Flea_Latching.anim
+- Assets/PintoBoyAssets/Facility Dash/audio/monster sounds/Bracken snap neck.ogg
+- Assets/PintoBoyAssets/Model/Materials/Pinto Blue.mat
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/Hallway Hide.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/weapons/Shovel_GotHit.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/EnterHallway 7.anim
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/bracken/Lj Bracken.controller
+- Assets/PintoBoyAssets/Facility Dash/sprites/weapons/Shovel.controller
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/Thumper.prefab
+- Assets/PintoBoyAssets/PintoBoy.prefab
+- Assets/PintoBoyAssets/Facility Dash/sprites/ui/Buttons_4.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/Nutcracker.controller
+- Assets/PintoBoyAssets/Facility Dash/sprites/main menu/TitleScreen_16.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/HallwayExitEnter_17.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/Bracken.png
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/Loot Bug_Idle.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/ui/Buttons_3.asset
+- Assets/PintoBoyAssets/Lethal Jumpany/Audio/59_confirm (start game).ogg
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/employee/EmployeeDeath_0.asset
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/employee/2DEmployee_Run.anim
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/bracken/Lj Bracken_Run2.asset
+- Assets/PintoBoyAssets/Facility Dash/audio/37_level (no highscore).ogg
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/background/RailingGround_Stop.anim
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/slime/Slime.controller
+- Assets/PintoBoyAssets/Facility Dash/sprites/main menu/TitleScreen_22.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/FDGame.controller
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/default/FDEnemy_Idle.anim
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/background/Ceiling.png
+- Assets/PintoBoyAssets/Facility Dash/FDCartridge icon.png
+- Assets/PintoBoyAssets/Facility Dash/sprites/ui/Buttons_Attack.anim
+- Assets/PintoBoyAssets/Lethal Jumpany/Audio/53_step2 (spider movement).ogg
+- Assets/PintoBoyAssets/Facility Dash/sprites/weapons/Shovel_3.asset
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/bracken/Lj Bracken_Kill2.anim
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/bracken/Lj Bracken_Kill12.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/ui/Buttons_1.asset
+- Assets/PintoBoyAssets/Lethal Jumpany/LJCartridge icon.asset
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/slime/Slime_1.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/FDGame_UnHiding.anim
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/employee/EmployeeDeath_8.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/Snare Flea.controller
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/background/Ceiling.asset
+- Assets/PintoBoyAssets/Facility Dash/audio/monster sounds/Bracken found.ogg
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/slime/Slime_2.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/HallwayExitEnter_8.asset
+- Assets/PintoBoyAssets/Facility Dash/FDGame.prefab
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/menus/Main Menu.controller
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/bracken/Lj Bracken.png
+- Assets/PintoBoyAssets/Facility Dash/sprites/weapons/Shovel_Idle.anim
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/employee/EmployeeDeath_5.asset
+- Assets/PintoBoyAssets/Lethal Jumpany/Cartridge.mat
+- Assets/PintoBoyAssets/Facility Dash/sprites/ui/Tooltips.controller
+- Assets/PintoBoyAssets/Facility Dash/Cartridge.001.mat
+- Assets/PintoBoyAssets/Facility Dash/FDCartridge icon.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/main menu/TitleScreen_12.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/weapons/aWeapon_GotHit.anim
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/employee/EmployeeDeath_1.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/weapons/Shovel.png
+- Assets/PintoBoyAssets/PintoBoyDuskItem.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/main menu/TitleScreen_20.asset
+- Assets/PintoBoyAssets/Facility Dash/audio/monster sounds/nutcracker entrance.ogg
+- Assets/PintoBoyAssets/Facility Dash/sprites/ui/PlayerHealth.png
+- Assets/PintoBoyAssets/Facility Dash/sprites/main menu/Start.anim
+- Assets/PintoBoyAssets/Font/VCR_OSD_MONO_1 Material.mat
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/ExitHallway 15.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/Bracken_1.asset
+- Assets/PintoBoyAssets/Model/Render Texture.renderTexture
+- Assets/PintoBoyAssets/Facility Dash/sprites/ui/Stamina_1.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/default/FDEnemy_Leave.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/Hallway 2.anim
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/spider/Spider.controller
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/EnterHallway 4.anim
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/Bracken.prefab
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/HallwayEnter_6.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/ExitHallway 11.anim
+- Assets/PintoBoyAssets/Lethal Jumpany/Audio/22_walk2 (player step 2).ogg
+- Assets/PintoBoyAssets/PintoBoyItem.asset
+- Assets/PintoBoyAssets/Model/Materials/Border.mat
+- Assets/PintoBoyAssets/Facility Dash/audio/28_jingle (Facility Cleared).ogg
+- Assets/PintoBoyAssets/Facility Dash/sprites/hallway/HallwayEnter_5.asset
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/menus/Main Menu_0.asset
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/employee/EmployeeDeath.png
+- Assets/PintoBoyAssets/Facility Dash/sprites/main menu/TitleScreen_6.asset
+- Assets/PintoBoyAssets/Lethal Jumpany/2d/loot bug/Lj Loot Bug.prefab
+- Assets/PintoBoyAssets/Facility Dash/audio/57_drop (Enemy killed).ogg
+- Assets/PintoBoyAssets/Facility Dash/sprites/ui/Buttons_6.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/Nutcracker_0.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/main menu/TitleScreen_10.asset
+- Assets/PintoBoyAssets/Facility Dash/sprites/monsters/Nutcracker_Attack.anim
+Dependencies: []

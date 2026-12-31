@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: PintoBoy Content Container
   m_EditorClassIdentifier: 
   assetBundles:
-  - assetBundleName: pintoboy.duskmod
-    enabledByDefault: 0
+  - assetBundleName: pintoboyassets
+    enabledByDefault: 1
     configName: PintoBoy

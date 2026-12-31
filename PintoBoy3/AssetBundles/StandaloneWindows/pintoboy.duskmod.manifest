@@ -1,0 +1,33 @@
+ManifestFileVersion: 0
+CRC: 3267989607
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 370d77d9100760c058c56639bb0dd431
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: afa612cb45ef6da968d19e7171c8c793
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 370d77d9100760c058c56639bb0dd431
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 49
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: -1097792660, guid: 9314710edc56d494ea2ca404942c4a0d, type: 3}
+- Class: 114
+  Script: {fileID: -303672662, guid: 9314710edc56d494ea2ca404942c4a0d, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers:
+- AssemblyName: com.github.teamxiaolan.dawnlib.dusk
+  ClassName: Dusk.AssetBundleData
+Assets:
+- Assets/PintoBoy Content Container.asset
+- Assets/PintoBoy Mod Information.asset
+Dependencies: []

@@ -24,6 +24,6 @@ MonoBehaviour:
     startingCreditsEnabled: 0
     startingCredits: 0
   _moon:
-    autoLoadMoonEnabled: 0
+    autoLoadMoonEnabled: 1
     levelSceneName: 
-    selectableLevel: {fileID: 0}
+    selectableLevel: {fileID: 11400000, guid: afecd5867172388489062adafc8b5e12, type: 2}

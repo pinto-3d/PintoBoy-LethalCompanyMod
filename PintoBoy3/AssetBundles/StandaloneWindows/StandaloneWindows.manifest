@@ -1,0 +1,10 @@
+ManifestFileVersion: 0
+CRC: 2888989899
+AssetBundleManifest:
+  AssetBundleInfos:
+    Info_0:
+      Name: pintoboy.duskmod
+      Dependencies: {}
+    Info_1:
+      Name: pintoboyassets
+      Dependencies: {}
