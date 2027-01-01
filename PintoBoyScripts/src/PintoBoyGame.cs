@@ -3,11 +3,11 @@ using System.Collections.Generic;
 using System.Text;
 using UnityEngine;
 
-namespace PintoMod.Assets.Scripts
+namespace PintoBoy.Assets.Scripts
 {
     public abstract class PintoBoyGame : MonoBehaviour
     {
-        public PintoBoy pintoBoy;
+        public PintoBoyObject pintoBoy;
         public bool isActive;
         public bool isPaused;
         public bool isInGame;

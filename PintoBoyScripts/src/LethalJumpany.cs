@@ -8,7 +8,7 @@ using UnityEngine.UIElements.UIR;
 using System;
 using Random = UnityEngine.Random;
 
-namespace PintoMod.Assets.Scripts.LethalJumpany
+namespace PintoBoy.Assets.Scripts.LethalJumpany
 {
     public enum LJState
     {
@@ -19,7 +19,7 @@ namespace PintoMod.Assets.Scripts.LethalJumpany
     }
 
 
-    public class LethalJumpany : PintoBoy
+    public class LethalJumpany : PintoBoyObject
     {
         Animator fadeAnim;
 
@@ -96,7 +96,7 @@ namespace PintoMod.Assets.Scripts.LethalJumpany
         float spawnEnemyEveryMax = 100f;
         float lastTimeSpawned = 0f;
 
-        List<LJEnemy> enemies = new List<LJEnemy>();
+        List<LJ_Enemy> enemies = new List<LJ_Enemy>();
 
         bool invincible = false;
         float invincibleTime = 2f;
@@ -154,28 +154,28 @@ namespace PintoMod.Assets.Scripts.LethalJumpany
         {
             base.Awake();
 
-            acPlayerJump = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.ljAudioPath + "23_ladder (player land)");
-            acSnapNeck = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.ljAudioPath + "12_exchange (snap neck)");
-            acSnapNeckLand = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.ljAudioPath + "67_knock (fall after neck snap)");
+            acPlayerJump = PintoBoyBase.GetAudioClip(PintoBoyBase.ljAudioPath + "23_ladder (player land)");
+            acSnapNeck = PintoBoyBase.GetAudioClip(PintoBoyBase.ljAudioPath + "12_exchange (snap neck)");
+            acSnapNeckLand = PintoBoyBase.GetAudioClip(PintoBoyBase.ljAudioPath + "67_knock (fall after neck snap)");
 
             acPlayerSteps = new AudioClip[] {
-                Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.ljAudioPath + "21_walk1 (player step 1)"),
-                Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.ljAudioPath + "22_walk2 (player step 2)")
+                PintoBoyBase.GetAudioClip(PintoBoyBase.ljAudioPath + "21_walk1 (player step 1)"),
+                PintoBoyBase.GetAudioClip(PintoBoyBase.ljAudioPath + "22_walk2 (player step 2)")
             };
 
             acSpiderSteps = new AudioClip[] {
-                Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.ljAudioPath + "52_step1 (spider movement)"),
-                Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.ljAudioPath + "53_step2 (spider movement)"),
-                Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.ljAudioPath + "54_step3 (spider movement)"),
-                Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.ljAudioPath + "55_step4 (spider movement)")
+                PintoBoyBase.GetAudioClip(PintoBoyBase.ljAudioPath + "52_step1 (spider movement)"),
+                PintoBoyBase.GetAudioClip(PintoBoyBase.ljAudioPath + "53_step2 (spider movement)"),
+                PintoBoyBase.GetAudioClip(PintoBoyBase.ljAudioPath + "54_step3 (spider movement)"),
+                PintoBoyBase.GetAudioClip(PintoBoyBase.ljAudioPath + "55_step4 (spider movement)")
             };
 
-            acLootbugStep = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.ljAudioPath + "47_grass (lootbug movement)");
-            acSlimeStep = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.ljAudioPath + "30_triangle (slime movement)");
-            acConfirm = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.ljAudioPath + "59_confirm (start game)");
-            acNewHighscore = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.ljAudioPath + "24_levelclear (new highscore)");
-            acNoHighscore = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.ljAudioPath + "64_lose2 (no highscore)");
-            acBackgroundSong = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.ljAudioPath + "danger_streets");
+            acLootbugStep = PintoBoyBase.GetAudioClip(PintoBoyBase.ljAudioPath + "47_grass (lootbug movement)");
+            acSlimeStep = PintoBoyBase.GetAudioClip(PintoBoyBase.ljAudioPath + "30_triangle (slime movement)");
+            acConfirm = PintoBoyBase.GetAudioClip(PintoBoyBase.ljAudioPath + "59_confirm (start game)");
+            acNewHighscore = PintoBoyBase.GetAudioClip(PintoBoyBase.ljAudioPath + "24_levelclear (new highscore)");
+            acNoHighscore = PintoBoyBase.GetAudioClip(PintoBoyBase.ljAudioPath + "64_lose2 (no highscore)");
+            acBackgroundSong = PintoBoyBase.GetAudioClip(PintoBoyBase.ljAudioPath + "danger_streets");
             if(acBackgroundSong != null)
             {
                 backgroundMusicTime = acBackgroundSong.length;
@@ -395,7 +395,7 @@ namespace PintoMod.Assets.Scripts.LethalJumpany
         [ServerRpc]
         void SpawnRandomEnemyServerRpc()
         {
-            int random = Random.Range(0, Pinto_ModBase.i.lJEnemies.Length);
+            int random = Random.Range(0, PintoBoyBase.ljEnemies.Length);
         }
 
         public void SetFade(FadeState state)
@@ -446,7 +446,7 @@ namespace PintoMod.Assets.Scripts.LethalJumpany
         {
             Debug.Log("PintoBoy LJ: Spawning enemy serverside");
             PintoEnemyType enemyType = (PintoEnemyType)enemyIndex;
-            SpawnEnemy(Pinto_ModBase.i.lJEnemies[enemyIndex], EnumToEnemySpawnPoint(enemyType), 0);
+            SpawnEnemy(PintoBoyBase.ljEnemies[enemyIndex], EnumToEnemySpawnPoint(enemyType), 0);
             SpawnEnemyClientRpc(enemyIndex);
         }
 
@@ -457,20 +457,20 @@ namespace PintoMod.Assets.Scripts.LethalJumpany
             PintoEnemyType enemyType = (PintoEnemyType)enemyIndex;
             if (!IsServer)
             {
-                SpawnEnemy(Pinto_ModBase.i.lJEnemies[enemyIndex], EnumToEnemySpawnPoint(enemyType), 0);
+                SpawnEnemy(PintoBoyBase.ljEnemies[enemyIndex], EnumToEnemySpawnPoint(enemyType), 0);
             }
         }
 
-        LJEnemy SpawnEnemy(LJEnemy prefab, Transform position, float spawnOffset)
+        LJ_Enemy SpawnEnemy(LJ_Enemy prefab, Transform position, float spawnOffset)
         {
-            LJEnemy enemyObj = Instantiate(prefab, position.position, Quaternion.identity, position);
+            LJ_Enemy enemyObj = Instantiate(prefab, position.position, Quaternion.identity, position);
             enemyObj.Initialize(this, Vector3.right * spawnOffset, increaseSpeedAddition * speedAdditionMultiplier);
             enemyObj.onDeath.AddListener(OnEnemyDeath);
             enemies.Add(enemyObj);
             return enemyObj;
         }
 
-        void OnEnemyDeath(LJEnemy enemy)
+        void OnEnemyDeath(LJ_Enemy enemy)
         {
             enemies.Remove(enemy);
             enemy.onDeath.RemoveListener(OnEnemyDeath);
@@ -580,7 +580,7 @@ namespace PintoMod.Assets.Scripts.LethalJumpany
         {
             if (enemies.Count > 0)
             {
-                foreach (LJEnemy enemy in enemies)
+                foreach (LJ_Enemy enemy in enemies)
                 {
                     Destroy(enemy.gameObject);
                 }
@@ -588,11 +588,11 @@ namespace PintoMod.Assets.Scripts.LethalJumpany
             }
         }
 
-        void ClearEnemiesExcept(LJEnemy enemy)
+        void ClearEnemiesExcept(LJ_Enemy enemy)
         {
             if (enemies.Count > 0)
             {
-                foreach (LJEnemy enemys in enemies)
+                foreach (LJ_Enemy enemys in enemies)
                 {
                     if (enemys == enemy)
                     {

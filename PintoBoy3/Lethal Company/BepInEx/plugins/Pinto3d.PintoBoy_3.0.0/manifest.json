@@ -1,0 +1,10 @@
+{
+  "name": "PintoBoy",
+  "version_number": "3.0.0",
+  "description": "Adds a scrap with minigames reminiscent of 80s handhelds",
+  "website_url": "https://github.com/pinto-3d/PintoBoy-LethalCompanyMod",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2100",
+    "TeamXiaolan-DawnLib-0.9.7"
+  ]
+}

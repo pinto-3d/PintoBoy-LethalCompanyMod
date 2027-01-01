@@ -9,7 +9,7 @@ using UnityEngine.Events;
 using Random = UnityEngine.Random;
 
 
-namespace PintoMod.Assets.Scripts.FacilityDash
+namespace PintoBoy.Assets.Scripts.FacilityDash
 {
     public class FD_SnareFlea : FD_Enemy
     {
@@ -33,8 +33,8 @@ namespace PintoMod.Assets.Scripts.FacilityDash
             EnemyName = "Snare Flea";
             Health = 3;
             AttackSpeeed = 8;
-            acEntrance = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.fdAudioPath + "monster sounds/Snare Flea walk");
-            acAngered = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.fdAudioPath + "monster sounds/Snare Flea on head");
+            acEntrance = PintoBoyBase.GetAudioClip(PintoBoyBase.fdAudioPath + "monster sounds/Snare Flea walk");
+            acAngered = PintoBoyBase.GetAudioClip(PintoBoyBase.fdAudioPath + "monster sounds/Snare Flea on head");
         }
 
         void LateUpdate()

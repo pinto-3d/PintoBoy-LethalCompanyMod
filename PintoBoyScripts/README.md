@@ -1,0 +1,12 @@
+# TODO before release:
+- `thunderstore.toml`:
+    - **Important**: Set `namespace` (this is your author name) and `description`
+    - Set `websiteUrl`
+    - Update `DawnLib` version
+    - Note that the name of your mod is determined by the name of the project, and the version is determined in your `.csproj`
+- `.csproj`:
+    - Update `DawnLib` version
+- `PintoBoyKeys.cs`:
+    - Look in this file
+- Update this README! (it gets used to generate your mods readme)
+- Finally, build in the `Release` configuration to create the zip

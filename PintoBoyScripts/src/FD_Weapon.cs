@@ -4,7 +4,7 @@ using UnityEngine;
 using UnityEngine.Events;
 
 
-namespace PintoMod.Assets.Scripts.FacilityDash
+namespace PintoBoy.Assets.Scripts.FacilityDash
 {
     public class FD_Weapon : MonoBehaviour
     {

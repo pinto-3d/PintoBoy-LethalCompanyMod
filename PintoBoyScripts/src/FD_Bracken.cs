@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 
 
-namespace PintoMod.Assets.Scripts.FacilityDash
+namespace PintoBoy.Assets.Scripts.FacilityDash
 {
     public class FD_Bracken : FD_Enemy
     {
@@ -40,8 +40,8 @@ namespace PintoMod.Assets.Scripts.FacilityDash
             Health = 6;
             AttackSpeeed = 3f;
             AttackDamage = 5;
-            acEntrance = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.fdAudioPath + "monster sounds/Bracken found");
-            acAngered = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.fdAudioPath + "monster sounds/Bracken Angered");
+            acEntrance = PintoBoyBase.GetAudioClip(PintoBoyBase.fdAudioPath + "monster sounds/Bracken found");
+            acAngered = PintoBoyBase.GetAudioClip(PintoBoyBase.fdAudioPath + "monster sounds/Bracken Angered");
         }
 
         void Update()

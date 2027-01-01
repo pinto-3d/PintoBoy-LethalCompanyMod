@@ -1,6 +1,6 @@
 ﻿using UnityEngine;
 
-namespace PintoMod.Assets.Scripts
+namespace PintoBoy.Assets.Scripts
 {
     public class PintoBoyDisplay : MonoBehaviour
     {

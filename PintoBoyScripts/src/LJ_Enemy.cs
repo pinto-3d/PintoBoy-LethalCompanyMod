@@ -1,4 +1,4 @@
-﻿using PintoMod.Assets.Scripts.LethalJumpany;
+﻿using PintoBoy.Assets.Scripts.LethalJumpany;
 using System.Collections;
 using System.Collections.Generic;
 using Unity.Netcode;
@@ -12,13 +12,13 @@ public enum PintoEnemyType
     Lootbug = 2
 }
 
-public class LJEnemy : NetworkBehaviour
+public class LJ_Enemy : NetworkBehaviour
 {
     public PintoEnemyType enemyType;
     public float speed = 5f;
     float distance;
     public LethalJumpany game;
-    public UnityEvent<LJEnemy> onDeath = new UnityEvent<LJEnemy>();
+    public UnityEvent<LJ_Enemy> onDeath = new UnityEvent<LJ_Enemy>();
 
     public Animator animator;
     public bool paused = false;

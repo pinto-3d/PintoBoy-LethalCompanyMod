@@ -6,33 +6,31 @@ using System.Threading.Tasks;
 using Unity.Netcode;
 using UnityEngine;
 using UnityEngine.Events;
+using Random = UnityEngine.Random;
 
 
-namespace PintoMod.Assets.Scripts.FacilityDash
+namespace PintoBoy.Assets.Scripts.FacilityDash
 {
-
-
-    public class FD_BunkerSpider : FD_Enemy
+    public class FD_Thumper : FD_Enemy
     {
         void Awake()
         {
             Initialize();
-            acEntrance = Pinto_ModBase.GetAudioClip(Pinto_ModBase.i.fdAudioPath + "monster sounds/spider sound");
         }
 
         public override void Initialize()
         {
             base.Initialize();
-            EnemyName = "BunkerSpider";
-            Health = 5;
-            AttackSpeeed = 6;
+
+            EnemyName = "Thumper";
+            Health = 4;
+            AttackSpeeed = 5;
+            //acEntrance = Pinto_ModBase.GetAudioClip(Pinto_ModBase.fdAudioPath + "monster sounds/thumper yell");
         }
 
         void Update()
         {
             base.GameUpdate();
-
         }
-
     }
 }
