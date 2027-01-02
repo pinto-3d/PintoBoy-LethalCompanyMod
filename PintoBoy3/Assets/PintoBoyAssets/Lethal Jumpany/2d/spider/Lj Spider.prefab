@@ -13,7 +13,6 @@ GameObject:
   - component: {fileID: 95618682377417806}
   - component: {fileID: 70703437598541787}
   - component: {fileID: 8008822693963839882}
-  - component: {fileID: 5963322445483069647}
   m_Layer: 29
   m_Name: Lj Spider
   m_TagString: Untagged
@@ -165,31 +164,3 @@ MonoBehaviour:
   SpawnWithObservers: 1
   DontDestroyWithOwner: 0
   AutoObjectParentSync: 1
---- !u!114 &5963322445483069647
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1709254077376921}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6bca949f36512034e95bae2e8628ebb3, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  enemyType: 0
-  speed: 2.5
-  game: {fileID: 0}
-  onDeath:
-    m_PersistentCalls:
-      m_Calls: []
-  animator: {fileID: 0}
-  paused: 0
-  killedPlayer: 0
-  movementSounds:
-  - {fileID: 8300000, guid: 9316aa1c0a3b1d749a8ce3fed703e3b1, type: 3}
-  - {fileID: 8300000, guid: 249f210182a33cd4493290f8cff80214, type: 3}
-  - {fileID: 8300000, guid: 66196b7e8f233d1499bc4e1b6896d3d3, type: 3}
-  - {fileID: 8300000, guid: 3e5b7f502112b774091925d38262ecf5, type: 3}
-  parentNetworkID:
-    m_InternalValue: 0

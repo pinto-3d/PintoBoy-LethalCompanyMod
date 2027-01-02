@@ -1,15 +1,15 @@
 ManifestFileVersion: 0
-CRC: 4159426107
+CRC: 4083109835
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: 09778f0c99be8acef2e9eb90b95a6e30
+    Hash: 54644f3a7b03650e4a018c22a64f5485
   TypeTreeHash:
     serializedVersion: 2
-    Hash: db4c16af8b6181a06b7852ebfe2931d5
+    Hash: 703979460e8768e66c491c566164a711
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: 09778f0c99be8acef2e9eb90b95a6e30
+    Hash: 54644f3a7b03650e4a018c22a64f5485
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -53,12 +53,6 @@ ClassTypes:
 - Class: 95
   Script: {instanceID: 0}
 - Class: 114
-  Script: {fileID: 11500000, guid: 0f6117997e540fd488e9a2e9f41d3db7, type: 3}
-- Class: 114
-  Script: {fileID: 11500000, guid: 6bca949f36512034e95bae2e8628ebb3, type: 3}
-- Class: 114
-  Script: {fileID: 11500000, guid: 5a0c4becf5b162e4aa762f0d08046e3e, type: 3}
-- Class: 114
   Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
 - Class: 114
   Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
@@ -75,17 +69,7 @@ ClassTypes:
 - Class: 114
   Script: {fileID: 11500000, guid: d5a57f767e5e46a458fc5d3c628d0cbb, type: 3}
 - Class: 114
-  Script: {fileID: 11500000, guid: 454bb912fc954a6537a1657faec524ef, type: 3}
-- Class: 114
-  Script: {fileID: 11500000, guid: 3de7fe2d19a863d1f310540d1b74a9cc, type: 3}
-- Class: 114
-  Script: {fileID: 11500000, guid: 6dfc8ec6aebac6665d9781d273993f23, type: 3}
-- Class: 114
-  Script: {fileID: 11500000, guid: 86fe8f3fc59dc06ea6b45a1bbee64682, type: 3}
-- Class: 114
-  Script: {fileID: 11500000, guid: 3f96b1d166d19b209697e35b35d65c76, type: 3}
-- Class: 114
-  Script: {fileID: 11500000, guid: 3cf5a44414476512e00c3e7a2569a919, type: 3}
+  Script: {fileID: 11500000, guid: 65beea31b9c5b2345a86b95a5bb4932e, type: 3}
 - Class: 114
   Script: {fileID: 11500000, guid: eef129d5e40c07af534a8e24da6b5c16, type: 3}
 - Class: 115
@@ -149,6 +133,7 @@ Assets:
 - Assets/PintoBoyAssets/Facility Dash/sprites/ui/PlayerHealth 1.anim
 - Assets/PintoBoyAssets/Facility Dash/sprites/ui/Stamina_0.asset
 - Assets/PintoBoyAssets/Facility Dash/sprites/monsters/Loot Bug.prefab
+- Assets/PintoBoyAssets/Model/PintoBoyButton.controller
 - Assets/PintoBoyAssets/Facility Dash/sprites/monsters/Thumper.asset
 - Assets/PintoBoyAssets/Facility Dash/audio/monster sounds/nutcracker mad.ogg
 - Assets/PintoBoyAssets/Facility Dash/sprites/hallway/HallwayEnter_3.asset
@@ -254,6 +239,7 @@ Assets:
 - Assets/PintoBoyAssets/Facility Dash/sprites/FDGame_BrackenDeath.anim
 - Assets/PintoBoyAssets/Facility Dash/sprites/ui/UI_3.asset
 - Assets/PintoBoyAssets/Model/Materials/Darkness.mat
+- Assets/PintoBoyAssets/Model/PintoBoyButtonIdle.anim
 - Assets/PintoBoyAssets/Facility Dash/sprites/main menu/TitleScreen_15.asset
 - Assets/PintoBoyAssets/Facility Dash/sprites/monsters/Bracken_0.asset
 - Assets/PintoBoyAssets/Lethal Jumpany/2d/slime/Slime_3.asset
@@ -262,6 +248,7 @@ Assets:
 - Assets/PintoBoyAssets/Facility Dash/audio/monster sounds/Snare Flea on head.ogg
 - Assets/PintoBoyAssets/Facility Dash/sprites/monsters/Bracken_Attack.anim
 - Assets/PintoBoyAssets/Facility Dash/sprites/ui/UI_0.asset
+- Assets/PintoBoyAssets/Model/PintoBoyButtonPress.anim
 - Assets/PintoBoyAssets/Facility Dash/sprites/weapons/Shovel_2.asset
 - Assets/PintoBoyAssets/Model/3270Condensed-Regular SDF.asset
 - Assets/PintoBoyAssets/Lethal Jumpany/2d/employee/Run1.asset

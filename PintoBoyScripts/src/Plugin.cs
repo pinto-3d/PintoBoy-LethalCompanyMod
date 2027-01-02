@@ -65,12 +65,12 @@ namespace PintoBoy
         public static string basePath = "assets/pintoboyassets";
         public static string devicePath = $"{basePath}/device";
         public static string ljBasePath = $"{basePath}/lethal jumpany";
-        public static string ljAudioPath = $"{ljBasePath}/audio/";
+        public static string ljAudioPath = $"{ljBasePath}/audio";
         public static string ljSpritesPath = $"{ljBasePath}/2d";
 
 
         public static string fdBasePath = $"{basePath}/facility dash";
-        public static string fdAudioPath = $"{fdBasePath}/audio/";
+        public static string fdAudioPath = $"{fdBasePath}/audio";
         public static string fdSpritesPath = $"{fdBasePath}/sprites/monsters";
 
         private void Awake()
@@ -146,18 +146,41 @@ namespace PintoBoy
 
             itemPintoBoyPrefab = pintoBundle.LoadAsset<Item>($"{basePath}/pintoboyitem.asset");
             if (itemPintoBoyPrefab == null) throw new Exception("Failed to load Pinto Item!");
-            PintoBoyObject pintoBoy = itemPintoBoyPrefab.spawnPrefab.AddComponent<PintoBoyObject>();
+            LethalJumpany pintoBoy = itemPintoBoyPrefab.spawnPrefab.AddComponent<LethalJumpany>();
+            pintoBoy.grabbable = true;
+            pintoBoy.grabbableToEnemies = true;
+            pintoBoy.isInFactory = true;
             if (pintoBoy == null) throw new Exception("Failed to load Pinto Boy!");
             pintoBoy.itemProperties = itemPintoBoyPrefab;
+            PintoBoyDisplay pintoBoyDisplay = pintoBoy.transform.Find("PintoBoyDisplay").gameObject.AddComponent<PintoBoyDisplay>();
+            pintoBoyDisplay.camera = pintoBoyDisplay.transform.Find("Camera").GetComponent<Camera>();
 
             // Enemies
 
             ljSpiderPrefab = LoadPrefab<LJ_Enemy>($"{ljSpritesPath}/spider/lj spider.prefab");
+            ljSpiderPrefab.speed = 2.5f;
+            ljSpiderPrefab.movementSounds = new AudioClip[]
+            {
+                LoadAudioClip($"{ljAudioPath}/52_step1 (spider movement)"),
+                LoadAudioClip($"{ljAudioPath}/53_step2 (spider movement)"),
+                LoadAudioClip($"{ljAudioPath}/54_step3 (spider movement)"),
+                LoadAudioClip($"{ljAudioPath}/55_step4 (spider movement)")
+            };
             ljSlimePrefab = LoadPrefab<LJ_Enemy>($"{ljSpritesPath}/slime/lj slime.prefab");
+            ljSlimePrefab.speed = 1f;
+            ljSlimePrefab.movementSounds = new AudioClip[]
+            {
+                LoadAudioClip($"{ljAudioPath}/30_triangle (slime movement)")
+            };
             ljLootbugPrefab = LoadPrefab<LJ_Enemy>($"{ljSpritesPath}/loot bug/lj loot bug.prefab");
+            ljLootbugPrefab.speed = 3f;
+            ljLootbugPrefab.movementSounds = new AudioClip[]
+            {
+                LoadAudioClip($"{ljAudioPath}/47_grass (lootbug movement)")
+            };
 
             // Enemies
-            AudioClip acDefaultAttack = PintoBoyBase.GetAudioClip(PintoBoyBase.fdAudioPath + "67_knock (Player hit)");
+            AudioClip acDefaultAttack = PintoBoyBase.LoadAudioClip($"{PintoBoyBase.fdAudioPath}/67_knock (Player hit)");
 
             // Bracken
             fdBrackenPrefab = LoadPrefab<FD_Bracken>($"{fdSpritesPath}/bracken.prefab");
@@ -167,14 +190,14 @@ namespace PintoBoy
             fdNutcrackerPrefab = LoadPrefab<FD_Nutcracker>($"{fdSpritesPath}/nutcracker.prefab");
             fdThumperPrefab = LoadPrefab<FD_Thumper>($"{fdSpritesPath}/thumper.prefab");
 
-            fdThumperPrefab.acEntrance = PintoBoyBase.GetAudioClip(PintoBoyBase.fdAudioPath + "monster sounds/thumper yell");
+            fdThumperPrefab.acEntrance = PintoBoyBase.LoadAudioClip(PintoBoyBase.fdAudioPath + "/monster sounds/thumper yell");
             fdThumperPrefab.acDefaultAttack = acDefaultAttack;
 
             itemPintoBoyLJ = pintoBundle.LoadAsset<Item>($"{basePath}/pintoboyitem.asset");
             if (itemPintoBoyLJ == null) throw new Exception("Failed to load Pinto LJ Item!");
-            PintoBoyObject pintoBoyLJ = itemPintoBoyLJ.spawnPrefab.AddComponent<LethalJumpany>();
-            if (pintoBoyLJ == null) throw new Exception("Failed to load Pinto Boy!");
-            pintoBoyLJ.itemProperties = itemPintoBoyLJ;
+            //PintoBoyObject pintoBoyLJ = itemPintoBoyLJ.spawnPrefab.AddComponent<LethalJumpany>();
+            //if (pintoBoyLJ == null) throw new Exception("Failed to load Pinto Boy!");
+            //pintoBoyLJ.itemProperties = itemPintoBoyLJ;
 
             //TODO: REWRITE
             //itemPintoBoyFD = pintoBundle.LoadAsset<Item>($"{basePath}/pintoboy fd.asset");
@@ -200,7 +223,7 @@ namespace PintoBoy
             return component;
         }
 
-        public static AudioClip GetAudioClip(string path)
+        public static AudioClip LoadAudioClip(string path)
         {
             AudioClip clip = pintoBundle.LoadAsset<AudioClip>(path + ".wav");
             if (clip == null)

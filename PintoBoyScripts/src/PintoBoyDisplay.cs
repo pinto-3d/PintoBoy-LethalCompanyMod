@@ -53,15 +53,17 @@ namespace PintoBoy.Assets.Scripts
             Debug.Log("PintoBoy Cam: moving to stop intersecting");
             if (collision.transform.position.x > transform.position.x)
             {
-                Debug.Log("PintoBoy Cam: moving "+ (Vector3.right * (-50 - UnityEngine.Random.value)));
-                transform.position = transform.position + (Vector3.right * (-50 - UnityEngine.Random.value));
-                CheckColliders();
+                float rand = Random.value;
+                Vector3 position = transform.position + (Vector3.right * (-50 * Random.value));
+                Debug.Log("PintoBoy Cam: moving "+ position);
+                transform.position = position;
             }
             else
             {
-                Debug.Log("PintoBoy Cam: moving " + (Vector3.right * (50 + UnityEngine.Random.value)));
-                transform.position = transform.position + (Vector3.right * (50 + UnityEngine.Random.value));
-                CheckColliders();
+                float rand = Random.value;
+                Vector3 position = transform.position + (Vector3.right * (50 * Random.value));
+                Debug.Log("PintoBoy Cam: moving " + position);
+                transform.position = position;
             }
         }
     }

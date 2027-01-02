@@ -7,6 +7,7 @@ using Unity.Netcode;
 using System;
 using Random = UnityEngine.Random;
 using System.Linq;
+using Dawn.Utils;
 
 namespace PintoBoy.Assets.Scripts
 {
@@ -56,7 +57,7 @@ namespace PintoBoy.Assets.Scripts
         public NetworkVariable<float> highScore = new NetworkVariable<float>(default, NetworkVariableReadPermission.Everyone, NetworkVariableWritePermission.Owner);
         public NetworkVariable<float> currentScore = new NetworkVariable<float>(default, NetworkVariableReadPermission.Everyone, NetworkVariableWritePermission.Owner);
         public NetworkVariable<int> health = new NetworkVariable<int>(default, NetworkVariableReadPermission.Everyone, NetworkVariableWritePermission.Owner);
-        public NetworkVariable<Color32> color = new NetworkVariable<Color32>(default, NetworkVariableReadPermission.Everyone, NetworkVariableWritePermission.Owner);
+        public NetworkVariable<Color32> color = new NetworkVariable<Color32>(default, NetworkVariableReadPermission.Everyone, NetworkVariableWritePermission.Server);
         Color32 bodyColor;
         bool colorSet = false;
         bool testcolor = false;
@@ -75,6 +76,7 @@ namespace PintoBoy.Assets.Scripts
             //propColliders[1] = transform.Find("ScanNode").GetComponent<Collider>();
             //Debug.Log($"{this.name} propColliders Length:" + propColliders.Length + ", item 0:" + propColliders[0]);
 
+
             mainObjectRenderer = GetComponent<MeshRenderer>();
             Debug.Log($"{this.name} mainObjectRenderer: {mainObjectRenderer.name}");
 
@@ -86,11 +88,22 @@ namespace PintoBoy.Assets.Scripts
 
             useCooldown = 0.1f;
 
-            Debug.Log("scannode start");
-
             Debug.Log("scannode done");
             modelScreen = transform.Find("Screen").gameObject;
+            Transform tr = transform.Find("Button");
+            if(tr != null)
+            {
+                Debug.Log("button not null");
+            }
+            else
+            {
+                Debug.Log("button is null");
+            }
             animButton = transform.Find("Button").GetComponent<Animator>();
+            if (animButton == null)
+            {
+                Debug.Log("animButton not null");
+            }
 
             //insertedBattery = new Battery(false, 1);
             EnableItemMeshes(true);
@@ -113,49 +126,6 @@ namespace PintoBoy.Assets.Scripts
             //{
             //    SetBodyColor(color.Value);
             //}
-
-            if (IsServer && (!colorSet || testcolor))
-            {
-                Debug.Log("PintoBoy: setting body color");
-
-                /*Color options:
-                    White:          #FFFFFF     
-                    Charcoal:       #575757     
-                    Red:            #FF6B6B     
-                    Peach:          #FFDAB9     
-                    Banana:         #FFFFCC     
-                    Mint Green:     #98FF98     
-                    Teal:           #008080     
-                    Turqoise:       #5999BE
-                    Light Blue:     #CBCBFF     
-                    Fairy:          #D9AEDD
-                 */
-
-                string[] htmlColors = new string[]
-                 {
-                    "#FFFFFF",  // White
-                    "#575757",  // Charcoal
-                    "#FF6B6B",  // Red
-                    "#FFDAB9",  // Peach
-                    "#FFFFCC",  // Banana
-                    "#98FF98",  // Mint Green
-                    "#008080",  // Teal
-                    "#5999BE",  // Turquoise
-                    "#CBCBFF",  // Light Blue
-                    "#D9AEDD"   // Fairy
-                 };
-
-                Color32[] colorArray = new Color32[htmlColors.Length];
-                for (int i = 0; i < htmlColors.Length; i++)
-                {
-                    ColorUtility.TryParseHtmlString(htmlColors[i], out Color color);
-                    colorArray[i] = color;
-                }
-
-                ChangeBodyColorServerRpc(colorArray[Random.Range(0, colorArray.Length)]);
-                colorSet = true;
-                testcolor = false;
-            }
 
             if (!isBeingUsed)
             {
@@ -187,6 +157,49 @@ namespace PintoBoy.Assets.Scripts
                 ButtonPress();
                 pressButton = false;
             }
+        }
+
+        public void SetColor()
+        {
+            Debug.Log("PintoBoy: setting body color");
+
+            /*Color options:
+                White:          #FFFFFF     
+                Charcoal:       #575757     
+                Red:            #FF6B6B     
+                Peach:          #FFDAB9     
+                Banana:         #FFFFCC     
+                Mint Green:     #98FF98     
+                Teal:           #008080     
+                Turqoise:       #5999BE
+                Light Blue:     #CBCBFF     
+                Fairy:          #D9AEDD
+             */
+
+            string[] htmlColors = new string[]
+             {
+                    "#FFFFFF",  // White
+                    "#575757",  // Charcoal
+                    "#FF6B6B",  // Red
+                    "#FFDAB9",  // Peach
+                    "#FFFFCC",  // Banana
+                    "#98FF98",  // Mint Green
+                    "#008080",  // Teal
+                    "#5999BE",  // Turquoise
+                    "#CBCBFF",  // Light Blue
+                    "#D9AEDD"   // Fairy
+             };
+
+            Color32[] colorArray = new Color32[htmlColors.Length];
+            for (int i = 0; i < htmlColors.Length; i++)
+            {
+                ColorUtility.TryParseHtmlString(htmlColors[i], out Color color);
+                colorArray[i] = color;
+            }
+
+            ChangeBodyColorServerRpc(colorArray[Random.Range(0, colorArray.Length)]);
+            colorSet = true;
+            testcolor = false;
         }
 
         public virtual void GameUpdate() { }
@@ -235,7 +248,32 @@ namespace PintoBoy.Assets.Scripts
         {
             base.EquipItem();
             //playerHeldBy.equippedUsableItemQE = true;
-            ChangeOwnershipOfProp(playerHeldBy.playerClientId);
+            Debug.Log("trying to change ownership");
+            if(playerHeldBy == null)
+            {
+                Debug.Log("playerHeldBy is null");
+            }
+            ChangeOwnershipOfProp2ServerRpc(playerHeldBy.playerClientId);
+            Debug.Log("tried to change ownership");
+        }
+
+        [ServerRpc(RequireOwnership = false)]
+        private void ChangeOwnershipOfProp2ServerRpc(ulong NewOwner)
+        {
+            try
+            {
+                //base.gameObject.GetComponent<NetworkRigidbodyModifiable>().kinematicOnOwner = true;
+                base.transform.SetParent(playerHeldBy.localItemHolder, worldPositionStays: true);
+                //base.gameObject.GetComponent<ClientNetworkTransform>().InLocalSpace = true;
+                base.transform.localPosition = Vector3.zero;
+                base.transform.localEulerAngles = Vector3.zero;
+                playerHeldBy.grabSetParentServer = false;
+                base.gameObject.GetComponent<NetworkObject>().ChangeOwnership(NewOwner);
+            }
+            catch (Exception arg)
+            {
+                Debug.Log($"Failed to transfer ownership of prop to client: {arg}");
+            }
         }
 
         public virtual void ButtonPress()

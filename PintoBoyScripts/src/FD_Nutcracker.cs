@@ -26,9 +26,9 @@ namespace PintoBoy.Assets.Scripts.FacilityDash
             EnemyName = "Nutcracker";
             Health = 5;
             AttackSpeeed = 2.5f;
-            acEntrance = PintoBoyBase.GetAudioClip(PintoBoyBase.fdAudioPath + "monster sounds/nutcracker entrance");
-            acAngered = PintoBoyBase.GetAudioClip(PintoBoyBase.fdAudioPath + "monster sounds/nutcracker mad");
-            acShotgun = PintoBoyBase.GetAudioClip(PintoBoyBase.fdAudioPath + "monster sounds/shotgun");
+            acEntrance = PintoBoyBase.LoadAudioClip(PintoBoyBase.fdAudioPath + "monster sounds/nutcracker entrance");
+            acAngered = PintoBoyBase.LoadAudioClip(PintoBoyBase.fdAudioPath + "monster sounds/nutcracker mad");
+            acShotgun = PintoBoyBase.LoadAudioClip(PintoBoyBase.fdAudioPath + "monster sounds/shotgun");
 
 
             usesDefaultAttackSound = false;

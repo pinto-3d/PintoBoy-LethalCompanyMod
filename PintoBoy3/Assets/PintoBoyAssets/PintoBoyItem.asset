@@ -18,14 +18,14 @@ MonoBehaviour:
   twoHanded: 0
   twoHandedAnimation: 0
   disableHandsOnWall: 0
-  canBeGrabbedBeforeGameStart: 0
+  canBeGrabbedBeforeGameStart: 1
   disallowUtilitySlot: 0
   weight: 1
-  itemIsTrigger: 0
-  holdButtonUse: 0
+  itemIsTrigger: 1
+  holdButtonUse: 1
   itemSpawnsOnGround: 1
   isConductiveMetal: 0
-  isScrap: 0
+  isScrap: 1
   creditsWorth: 0
   lockedInDemo: 0
   highestSalePercentage: 80
@@ -56,7 +56,7 @@ MonoBehaviour:
   verticalOffset: 0
   floorYOffset: 0
   allowDroppingAheadOfPlayer: 0
-  restingRotation: {x: 0, y: 0, z: 90}
+  restingRotation: {x: 0, y: 0, z: 0}
   rotationOffset: {x: -157.52, y: 6.08, z: -2.3}
   positionOffset: {x: 0.11, y: 0.14, z: -0.07}
   meshOffset: 1

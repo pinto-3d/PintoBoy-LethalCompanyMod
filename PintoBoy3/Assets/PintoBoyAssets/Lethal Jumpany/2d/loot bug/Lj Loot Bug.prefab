@@ -13,7 +13,6 @@ GameObject:
   - component: {fileID: 95618682377417806}
   - component: {fileID: 60703437598541787}
   - component: {fileID: 8775952139685877587}
-  - component: {fileID: 8618002699136260042}
   m_Layer: 29
   m_Name: Lj Loot Bug
   m_TagString: Untagged
@@ -182,28 +181,3 @@ MonoBehaviour:
   SpawnWithObservers: 1
   DontDestroyWithOwner: 0
   AutoObjectParentSync: 1
---- !u!114 &8618002699136260042
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1709254077376921}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6bca949f36512034e95bae2e8628ebb3, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  enemyType: 2
-  speed: 3
-  game: {fileID: 0}
-  onDeath:
-    m_PersistentCalls:
-      m_Calls: []
-  animator: {fileID: 95618682377417806}
-  paused: 0
-  killedPlayer: 0
-  movementSounds:
-  - {fileID: 8300000, guid: 1f4d06dbe898c724eb597eff8c071da4, type: 3}
-  parentNetworkID:
-    m_InternalValue: 0

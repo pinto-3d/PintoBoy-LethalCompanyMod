@@ -25,7 +25,7 @@ public class LJ_Enemy : NetworkBehaviour
 
     public bool killedPlayer = false;
 
-    [SerializeField] AudioClip[] movementSounds;
+    [SerializeField] public AudioClip[] movementSounds;
     float currentMovementSoundTimer = 0f;
     int currentMovementSoundIndex = 0;
 

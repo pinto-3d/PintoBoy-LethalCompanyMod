@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4618682377417806}
   - component: {fileID: 65099118695303065}
-  - component: {fileID: 6233957151596036944}
+  - component: {fileID: 2827692910263905911}
   m_Layer: 0
   m_Name: PintoBoyDisplay
   m_TagString: Untagged
@@ -56,7 +56,7 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 2.1, y: 2.1, z: 0.3}
   m_Center: {x: 0, y: 0, z: 0.1}
---- !u!114 &6233957151596036944
+--- !u!114 &2827692910263905911
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -65,7 +65,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1709254077376921}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5a0c4becf5b162e4aa762f0d08046e3e, type: 3}
+  m_Script: {fileID: 11500000, guid: 65beea31b9c5b2345a86b95a5bb4932e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   camera: {fileID: 4304100539053317252}

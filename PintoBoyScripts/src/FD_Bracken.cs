@@ -40,8 +40,8 @@ namespace PintoBoy.Assets.Scripts.FacilityDash
             Health = 6;
             AttackSpeeed = 3f;
             AttackDamage = 5;
-            acEntrance = PintoBoyBase.GetAudioClip(PintoBoyBase.fdAudioPath + "monster sounds/Bracken found");
-            acAngered = PintoBoyBase.GetAudioClip(PintoBoyBase.fdAudioPath + "monster sounds/Bracken Angered");
+            acEntrance = PintoBoyBase.LoadAudioClip(PintoBoyBase.fdAudioPath + "monster sounds/Bracken found");
+            acAngered = PintoBoyBase.LoadAudioClip(PintoBoyBase.fdAudioPath + "monster sounds/Bracken Angered");
         }
 
         void Update()

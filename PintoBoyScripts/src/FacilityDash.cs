@@ -207,15 +207,15 @@ namespace PintoBoy.Assets.Scripts.FacilityDash
             Debug.Log("PintoBoy FD: FD Awake");
             mainmenuWaitTimer = mainmenuWaitTime;
 
-            acNewHighscore = PintoBoyBase.GetAudioClip(PintoBoyBase.fdAudioPath + "80_chaindone (highscore)");
-            acNoHighscore = PintoBoyBase.GetAudioClip(PintoBoyBase.fdAudioPath + "37_level (no highscore)");
-            acPlayerAttack = PintoBoyBase.GetAudioClip(PintoBoyBase.fdAudioPath + "12_exchange (player attack)");
-            acPlayerAttack2 = PintoBoyBase.GetAudioClip(PintoBoyBase.fdAudioPath + "78_arrowhit (player attack 2)");
-            acFacilityCleared = PintoBoyBase.GetAudioClip(PintoBoyBase.fdAudioPath + "28_jingle (Facility Cleared)");
-            acEnemyKilled = PintoBoyBase.GetAudioClip(PintoBoyBase.fdAudioPath + "57_drop (Enemy killed)");
-            acSong1 = PintoBoyBase.GetAudioClip(PintoBoyBase.fdAudioPath + "encounter");
-            acSong2 = PintoBoyBase.GetAudioClip(PintoBoyBase.fdAudioPath + "intruder_alert");
-            acSnapNeck = PintoBoyBase.GetAudioClip(PintoBoyBase.fdAudioPath + "monster sounds/Bracken snap neck");
+            acNewHighscore = PintoBoyBase.LoadAudioClip(PintoBoyBase.fdAudioPath + "80_chaindone (highscore)");
+            acNoHighscore = PintoBoyBase.LoadAudioClip(PintoBoyBase.fdAudioPath + "37_level (no highscore)");
+            acPlayerAttack = PintoBoyBase.LoadAudioClip(PintoBoyBase.fdAudioPath + "12_exchange (player attack)");
+            acPlayerAttack2 = PintoBoyBase.LoadAudioClip(PintoBoyBase.fdAudioPath + "78_arrowhit (player attack 2)");
+            acFacilityCleared = PintoBoyBase.LoadAudioClip(PintoBoyBase.fdAudioPath + "28_jingle (Facility Cleared)");
+            acEnemyKilled = PintoBoyBase.LoadAudioClip(PintoBoyBase.fdAudioPath + "57_drop (Enemy killed)");
+            acSong1 = PintoBoyBase.LoadAudioClip(PintoBoyBase.fdAudioPath + "encounter");
+            acSong2 = PintoBoyBase.LoadAudioClip(PintoBoyBase.fdAudioPath + "intruder_alert");
+            acSnapNeck = PintoBoyBase.LoadAudioClip(PintoBoyBase.fdAudioPath + "monster sounds/Bracken snap neck");
 
             Debug.Log("PintoBoy FD: Loaded Audio.");
 

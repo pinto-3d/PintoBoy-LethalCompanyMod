@@ -17,7 +17,7 @@ namespace PintoBoy.Assets.Scripts.FacilityDash
         void Awake()
         {
             Initialize();
-            acEntrance = PintoBoyBase.GetAudioClip(PintoBoyBase.fdAudioPath + "monster sounds/spider sound");
+            acEntrance = PintoBoyBase.LoadAudioClip(PintoBoyBase.fdAudioPath + "monster sounds/spider sound");
         }
 
         public override void Initialize()

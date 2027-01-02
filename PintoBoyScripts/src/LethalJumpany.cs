@@ -112,18 +112,12 @@ namespace PintoBoy.Assets.Scripts.LethalJumpany
         int deathAnimIndex = 0;
 
         public AudioClip[] acPlayerSteps;
-        //public AudioClip acPlayerStep1;
-        //public AudioClip acPlayerStep2;
         public AudioClip acPlayerJump;
 
         public AudioClip acSnapNeck;
         public AudioClip acSnapNeckLand;
 
         public AudioClip[] acSpiderSteps;
-        //public AudioClip acSpiderStep1;
-        //public AudioClip acSpiderStep2;
-        //public AudioClip acSpiderStep3;
-        //public AudioClip acSpiderStep4;
 
         public AudioClip acLootbugStep;
 
@@ -154,28 +148,19 @@ namespace PintoBoy.Assets.Scripts.LethalJumpany
         {
             base.Awake();
 
-            acPlayerJump = PintoBoyBase.GetAudioClip(PintoBoyBase.ljAudioPath + "23_ladder (player land)");
-            acSnapNeck = PintoBoyBase.GetAudioClip(PintoBoyBase.ljAudioPath + "12_exchange (snap neck)");
-            acSnapNeckLand = PintoBoyBase.GetAudioClip(PintoBoyBase.ljAudioPath + "67_knock (fall after neck snap)");
+            acPlayerJump = PintoBoyBase.LoadAudioClip($"{PintoBoyBase.ljAudioPath}/23_ladder (player land)");
+            acSnapNeck = PintoBoyBase.LoadAudioClip($"{PintoBoyBase.ljAudioPath}/12_exchange (snap neck)");
+            acSnapNeckLand = PintoBoyBase.LoadAudioClip($"{PintoBoyBase.ljAudioPath}/67_knock (fall after neck snap)");
 
             acPlayerSteps = new AudioClip[] {
-                PintoBoyBase.GetAudioClip(PintoBoyBase.ljAudioPath + "21_walk1 (player step 1)"),
-                PintoBoyBase.GetAudioClip(PintoBoyBase.ljAudioPath + "22_walk2 (player step 2)")
+                PintoBoyBase.LoadAudioClip($"{PintoBoyBase.ljAudioPath}/21_walk1 (player step 1)"),
+                PintoBoyBase.LoadAudioClip($"{PintoBoyBase.ljAudioPath}/22_walk2 (player step 2)")
             };
 
-            acSpiderSteps = new AudioClip[] {
-                PintoBoyBase.GetAudioClip(PintoBoyBase.ljAudioPath + "52_step1 (spider movement)"),
-                PintoBoyBase.GetAudioClip(PintoBoyBase.ljAudioPath + "53_step2 (spider movement)"),
-                PintoBoyBase.GetAudioClip(PintoBoyBase.ljAudioPath + "54_step3 (spider movement)"),
-                PintoBoyBase.GetAudioClip(PintoBoyBase.ljAudioPath + "55_step4 (spider movement)")
-            };
-
-            acLootbugStep = PintoBoyBase.GetAudioClip(PintoBoyBase.ljAudioPath + "47_grass (lootbug movement)");
-            acSlimeStep = PintoBoyBase.GetAudioClip(PintoBoyBase.ljAudioPath + "30_triangle (slime movement)");
-            acConfirm = PintoBoyBase.GetAudioClip(PintoBoyBase.ljAudioPath + "59_confirm (start game)");
-            acNewHighscore = PintoBoyBase.GetAudioClip(PintoBoyBase.ljAudioPath + "24_levelclear (new highscore)");
-            acNoHighscore = PintoBoyBase.GetAudioClip(PintoBoyBase.ljAudioPath + "64_lose2 (no highscore)");
-            acBackgroundSong = PintoBoyBase.GetAudioClip(PintoBoyBase.ljAudioPath + "danger_streets");
+            acConfirm = PintoBoyBase.LoadAudioClip($"{PintoBoyBase.ljAudioPath}/59_confirm (start game)");
+            acNewHighscore = PintoBoyBase.LoadAudioClip($"{PintoBoyBase.ljAudioPath}/24_levelclear (new highscore)");
+            acNoHighscore = PintoBoyBase.LoadAudioClip($"{PintoBoyBase.ljAudioPath}/64_lose2 (no highscore)");
+            acBackgroundSong = PintoBoyBase.LoadAudioClip($"{PintoBoyBase.ljAudioPath}/danger_streets");
             if(acBackgroundSong != null)
             {
                 backgroundMusicTime = acBackgroundSong.length;

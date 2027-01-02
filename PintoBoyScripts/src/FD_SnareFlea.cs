@@ -33,8 +33,8 @@ namespace PintoBoy.Assets.Scripts.FacilityDash
             EnemyName = "Snare Flea";
             Health = 3;
             AttackSpeeed = 8;
-            acEntrance = PintoBoyBase.GetAudioClip(PintoBoyBase.fdAudioPath + "monster sounds/Snare Flea walk");
-            acAngered = PintoBoyBase.GetAudioClip(PintoBoyBase.fdAudioPath + "monster sounds/Snare Flea on head");
+            acEntrance = PintoBoyBase.LoadAudioClip(PintoBoyBase.fdAudioPath + "monster sounds/Snare Flea walk");
+            acAngered = PintoBoyBase.LoadAudioClip(PintoBoyBase.fdAudioPath + "monster sounds/Snare Flea on head");
         }
 
         void LateUpdate()
